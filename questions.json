@@ -198,5 +198,205 @@
     "answer": "C- PaaS",
     "source": "IMG_1900.jpeg",
     "page": 1
+  },
+  {
+    "id": "img-q11",
+    "stem": "Which one of these tasks is not a continuous integration task?",
+    "stemAr": "أيٌّ من هذه المهام لا يُعد من مهام التكامل المستمر؟",
+    "options": [
+      "D- Deploy",
+      "B- Build",
+      "C- Merge",
+      "A- Plan"
+    ],
+    "optionsAr": [
+      "النشر",
+      "البناء",
+      "الدمج",
+      "التخطيط"
+    ],
+    "answer": "D- Deploy",
+    "source": "IMG_1901.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q12",
+    "stem": "You are reviewing a cloud service contract to determine if it is the right fit. Which section would you review to determine the maximum amount of downtime allotted in the contract?",
+    "stemAr": "تراجع عقد خدمة سحابية لمعرفة مدى ملاءمته. أي قسم تراجعه لمعرفة الحد الأقصى للتوقف المسموح به في العقد؟",
+    "options": [
+      "D- Force majeure",
+      "C- SLA",
+      "B- Indemnification",
+      "A- Data privacy and security provisions"
+    ],
+    "optionsAr": [
+      "القوة القاهرة",
+      "اتفاقية مستوى الخدمة",
+      "التعويض",
+      "بنود خصوصية البيانات وأمنها"
+    ],
+    "answer": "C- SLA",
+    "source": "IMG_1902.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q13",
+    "stem": "Which one of these tasks is not a continuous delivery task?",
+    "stemAr": "أيٌّ من هذه المهام لا يُعد من مهام التسليم المستمر؟",
+    "options": [
+      "D- Deploy",
+      "A- Monitor",
+      "C- Maintain",
+      "B- Test"
+    ],
+    "optionsAr": [
+      "النشر",
+      "المراقبة",
+      "الصيانة",
+      "الاختبار"
+    ],
+    "answer": "B- Test",
+    "source": "IMG_1903.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q14",
+    "stem": "Which technology aids in provisioning the systems and resources required for deploying an application?",
+    "stemAr": "أي تقنية تساعد على توفير الأنظمة والموارد اللازمة لنشر تطبيق؟",
+    "options": [
+      "B- Infrastructure as code",
+      "C- Compiler",
+      "A- Software version control",
+      "D- Continuous integration"
+    ],
+    "optionsAr": [
+      "البنية التحتية كرمز",
+      "المُصرّف",
+      "التحكم في إصدارات البرمجيات",
+      "التكامل المستمر"
+    ],
+    "answer": "B- Infrastructure as code",
+    "source": "IMG_1904.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q15",
+    "stem": "Which of the following defines the rule sets by which users and administrators must abide?",
+    "stemAr": "أي مما يلي يحدد مجموعات القواعد التي يجب على المستخدمين والمسؤولين الالتزام بها؟",
+    "options": [
+      "A- Procedures",
+      "D- Trending",
+      "C- Policies",
+      "B- Change management"
+    ],
+    "optionsAr": [
+      "الإجراءات",
+      "الاتجاهات",
+      "السياسات",
+      "إدارة التغيير"
+    ],
+    "answer": "C- Policies",
+    "source": "IMG_1905.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q16",
+    "stem": "How does virtualization help to consolidate an organization’s infrastructure?",
+    "stemAr": "كيف تساعد المحاكاة الافتراضية على دمج البنية التحتية للمؤسسة؟",
+    "options": [
+      "C- It requires more operating system licenses.",
+      "B- It allows multiple applications to run on a single computer.",
+      "D- It does not allow for infrastructure consolidation and actually requires more compute resources.",
+      "A- It allows a single application to be run on a single computer."
+    ],
+    "optionsAr": [
+      "تتطلب المزيد من تراخيص أنظمة التشغيل.",
+      "تتيح تشغيل عدة تطبيقات على جهاز كمبيوتر واحد.",
+      "لا تسمح بدمج البنية التحتية وتتطلب موارد حوسبة أكثر.",
+      "تتيح تشغيل تطبيق واحد على جهاز كمبيوتر واحد."
+    ],
+    "answer": "B- It allows multiple applications to run on a single computer.",
+    "source": "IMG_1906.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q17",
+    "stem": "Which of the following is not a service account best practice?",
+    "stemAr": "أيٌّ مما يلي لا يُعد من أفضل ممارسات حسابات الخدمات؟",
+    "options": [
+      "D- Monitor service account access based on documented privileges.",
+      "C- Limit access rights to only those absolutely necessary for the service’s role.",
+      "B- Restrict services by creating only local accounts on the systems instead of domain accounts.",
+      "A- Configure a service account for each key application."
+    ],
+    "optionsAr": [
+      "راقب الوصول إلى حساب الخدمة بحسب الصلاحيات الموثقة.",
+      "اقصر صلاحيات الوصول على ما تحتاجه الخدمة لدورها فقط.",
+      "قيّد الخدمات بإنشاء حسابات محلية فقط على الأنظمة بدلًا من حسابات النطاق.",
+      "أنشئ حساب خدمة لكل تطبيق أساسي."
+    ],
+    "answer": "B- Restrict services by creating only local accounts on the systems instead of domain accounts.",
+    "source": "IMG_1907.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q18",
+    "stem": "Which of the following allows you to scale resources up and down dynamically as required for a given application?",
+    "stemAr": "أيٌّ مما يلي يتيح زيادة الموارد أو خفضها ديناميكيًا حسب حاجة تطبيق معيّن؟",
+    "options": [
+      "D- VLAN",
+      "C- Elasticity",
+      "A- Subnetting",
+      "B- Resource pooling"
+    ],
+    "optionsAr": [
+      "الشبكة المحلية الافتراضية (VLAN)",
+      "المرونة",
+      "تقسيم الشبكات الفرعية",
+      "تجميع الموارد"
+    ],
+    "answer": "C- Elasticity",
+    "source": "IMG_1908.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q19",
+    "stem": "Which of the following data centers offers the same concepts as a physical data center with the benefits of cloud computing?",
+    "stemAr": "أي نوع من مراكز البيانات يقدم مفاهيم مركز البيانات الفعلي نفسها مع مزايا الحوسبة السحابية؟",
+    "options": [
+      "B- Public data center",
+      "C- Hybrid data center",
+      "A- Private data center",
+      "D- Virtual data center"
+    ],
+    "optionsAr": [
+      "مركز بيانات عام",
+      "مركز بيانات هجين",
+      "مركز بيانات خاص",
+      "مركز بيانات افتراضي"
+    ],
+    "answer": "D- Virtual data center",
+    "source": "IMG_1909.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q20",
+    "stem": "Which of the following gives a cloud provider the ability to distribute resources on an as-needed basis to the cloud consumer and in turn helps to improve efficiency and reduce costs?",
+    "stemAr": "أيٌّ مما يلي يمنح مزود السحابة القدرة على توزيع الموارد للمستهلك حسب الحاجة، مما يحسن الكفاءة ويخفض التكاليف؟",
+    "options": [
+      "D- Network isolation",
+      "B- Shared resources",
+      "C- Infrastructure consolidation",
+      "A- Elasticity"
+    ],
+    "optionsAr": [
+      "عزل الشبكة",
+      "الموارد المشتركة",
+      "دمج البنية التحتية",
+      "المرونة"
+    ],
+    "answer": "B- Shared resources",
+    "source": "IMG_1910.jpeg",
+    "page": 1
   }
 ]
