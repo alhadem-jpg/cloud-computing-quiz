@@ -1,572 +1,202 @@
 [
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:1:1",
-    "stem": "Computing Grid is one of the types of Grid computing.",
+    "id": "img-q1",
+    "stem": "Which of the following statements is a benefit of a hybrid cloud?",
+    "stemAr": "أي العبارات التالية تُعد ميزة للسحابة الهجينة؟",
     "options": [
-      "True",
-      "False"
+      "A- Data security management",
+      "C- Dependency of internal IT department",
+      "D- Complex networking",
+      "B- Requirement of a major financial investment"
     ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
+    "optionsAr": [
+      "إدارة أمن البيانات",
+      "الاعتماد على قسم تقنية المعلومات الداخلي",
+      "تعقيد الشبكات",
+      "الحاجة إلى استثمار مالي كبير"
+    ],
+    "answer": "A- Data security management",
+    "source": "IMG_1891.jpeg",
     "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:1:2",
-    "stem": "Grid computing as a method using a collection",
+    "id": "img-q2",
+    "stem": "Which of the following would be considered an example of IaaS?",
+    "stemAr": "أيٌّ مما يلي يُعد مثالًا على IaaS؟",
     "options": [
-      "f standard protocols to access storage capacity.",
-      "True",
-      "False"
+      "D- A database that is hosted in the cloud",
+      "A- Providing productivity software for use over the Internet",
+      "C- Providing hardware resources over the Internet",
+      "B- A multiuser program that is hosted by a third party"
     ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
+    "optionsAr": [
+      "قاعدة بيانات مستضافة في السحابة",
+      "توفير برامج إنتاجية للاستخدام عبر الإنترنت",
+      "توفير موارد الأجهزة عبر الإنترنت",
+      "برنامج متعدد المستخدمين تستضيفه جهة خارجية"
+    ],
+    "answer": "C- Providing hardware resources over the Internet",
+    "source": "IMG_1892.jpeg",
     "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:1:3",
-    "stem": "Extra-Computing is one of the grid computing types.",
+    "id": "img-q3",
+    "stem": "Which term is used to define the increasing number of services delivered over the Internet?",
+    "stemAr": "ما المصطلح المستخدم لوصف تزايد عدد الخدمات المقدمة عبر الإنترنت؟",
     "options": [
-      "True",
-      "False"
+      "A- XaaS",
+      "B- CaaS",
+      "C- MaaS",
+      "D- C-MaaS"
     ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
+    "optionsAr": [
+      "كل شيء كخدمة (XaaS)",
+      "الاتصالات كخدمة (CaaS)",
+      "التنقل كخدمة (MaaS)",
+      "الحوسبة كخدمة (C-MaaS)"
+    ],
+    "answer": "A- XaaS",
+    "source": "IMG_1893.jpeg",
     "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:1:4",
-    "stem": "Clients participating in the grid computing can be located in:",
+    "id": "img-q4",
+    "stem": "Voice over IP (VoIP) is an example of what type of cloud service?",
+    "stemAr": "يُعد الصوت عبر بروتوكول الإنترنت (VoIP) مثالًا على أي نوع من الخدمات السحابية؟",
     "options": [
-      "Partially different environments.",
-      "One environment.",
-      "partially different applications.",
-      "Completely different environments."
+      "C- MaaS",
+      "B- PaaS",
+      "A- IaaS",
+      "D- CaaS"
     ],
-    "answer": "Completely different environments.",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
+    "optionsAr": [
+      "التنقل كخدمة (MaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البنية التحتية كخدمة (IaaS)",
+      "الاتصالات كخدمة (CaaS)"
+    ],
+    "answer": "D- CaaS",
+    "source": "IMG_1894.jpeg",
     "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:2:5",
-    "stem": "The distributed system elements have only have storage functions.",
+    "id": "img-q5",
+    "stem": "A cloud deployment has been created explicitly for the finance department. What type of cloud deployment would this be defined as?",
+    "stemAr": "تم إنشاء نشر سحابي خصيصًا لقسم المالية. ما نوع النشر السحابي الذي ينطبق عليه ذلك؟",
     "options": [
-      "True",
-      "False"
+      "B- Hybrid cloud",
+      "C- Community cloud",
+      "A- Public cloud",
+      "D- Private cloud"
     ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 2
+    "optionsAr": [
+      "سحابة هجينة",
+      "سحابة مجتمعية",
+      "سحابة عامة",
+      "سحابة خاصة"
+    ],
+    "answer": "D- Private cloud",
+    "source": "IMG_1895.jpeg",
+    "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:2:6",
-    "stem": "Every second of unused CPU is LOST forever if we do not approve the distributed computing as a solution.",
+    "id": "img-q6",
+    "stem": "Which of the following would be considered an advantage of cloud computing?",
+    "stemAr": "أيٌّ مما يلي يُعد ميزة للحوسبة السحابية؟",
     "options": [
-      "True",
-      "False"
+      "D- Increased privacy for corporate data",
+      "A- Increased security",
+      "B- Ability to scale to meet growing usage demands",
+      "C- Ease of integrating equipment hosted in other data centers"
     ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 2
+    "optionsAr": [
+      "زيادة خصوصية بيانات الشركة",
+      "زيادة الأمان",
+      "القدرة على التوسع لتلبية تزايد الطلب على الاستخدام",
+      "سهولة دمج المعدات المستضافة في مراكز بيانات أخرى"
+    ],
+    "answer": "B- Ability to scale to meet growing usage demands",
+    "source": "IMG_1896.jpeg",
+    "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:2:7",
-    "stem": "One of the disadvantages of grid computing is that:",
+    "id": "img-q7",
+    "stem": "Which of the following statements would be used to explain a private cloud but not a public cloud?",
+    "stemAr": "أي العبارات التالية تشرح السحابة الخاصة ولا تنطبق على السحابة العامة؟",
     "options": [
-      "Customers do not have centralized administration.",
-      "Customers have centralized administration.",
-      "Customers do not have decentralized administration.",
-      "Customers have decentralized administration."
+      "C- Requires users to pay a monthly fee to access services",
+      "D- Provides incremental scalability",
+      "B- Dedicated to a single organization",
+      "A- Used as a service via the Internet"
     ],
-    "answer": "Customers do not have centralized administration.",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 2
+    "optionsAr": [
+      "تتطلب من المستخدمين دفع رسوم شهرية للوصول إلى الخدمات",
+      "توفر قابلية توسع تدريجية",
+      "مخصصة لمؤسسة واحدة",
+      "تُستخدم كخدمة عبر الإنترنت"
+    ],
+    "answer": "B- Dedicated to a single organization",
+    "source": "IMG_1897.jpeg",
+    "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:2:8",
-    "stem": "The distributed system is a set machines to coordinating the system's activities and sharing its resources.",
+    "id": "img-q8",
+    "stem": "What type of computing solution would be defined as a platform that is implemented within the corporate firewall and is under the control of the IT department?",
+    "stemAr": "ما نوع الحل الحاسوبي الذي يُنفّذ داخل جدار الحماية الخاص بالشركة ويكون تحت سيطرة قسم تقنية المعلومات؟",
     "options": [
-      "True",
-      "False"
+      "C- VLAN",
+      "D- VPN",
+      "A- Private cloud",
+      "B- Public cloud"
     ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 2
+    "optionsAr": [
+      "شبكة محلية افتراضية (VLAN)",
+      "شبكة خاصة افتراضية (VPN)",
+      "سحابة خاصة",
+      "سحابة عامة"
+    ],
+    "answer": "A- Private cloud",
+    "source": "IMG_1898.jpeg",
+    "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:2:9",
-    "stem": "One of the characteristics of distributed systems is : availability.",
+    "id": "img-q9",
+    "stem": "Which of the following cloud solutions provides only hardware and network resources to make up a cloud environment?",
+    "stemAr": "أي حل سحابي مما يلي يوفر موارد الأجهزة والشبكة فقط لتكوين بيئة سحابية؟",
     "options": [
-      "True",
-      "False"
+      "B- CaaS",
+      "C- PaaS",
+      "A- SaaS",
+      "D- IaaS"
     ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 2
+    "optionsAr": [
+      "الاتصالات كخدمة (CaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البرمجيات كخدمة (SaaS)",
+      "البنية التحتية كخدمة (IaaS)"
+    ],
+    "answer": "D- IaaS",
+    "source": "IMG_1899.jpeg",
+    "page": 1
   },
   {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:3:1",
-    "stem": "Storage virtualization dynamically reallocate storage space.",
+    "id": "img-q10",
+    "stem": "Which of the following would give developers a place to build applications and services over the Internet?",
+    "stemAr": "أيٌّ مما يلي يوفر للمطورين مكانًا لبناء التطبيقات والخدمات عبر الإنترنت؟",
     "options": [
-      "True",
-      "False"
+      "D- Virtual machines",
+      "B- SaaS",
+      "C- PaaS",
+      "A- IaaS"
     ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 3
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:3:2",
-    "stem": "Virtualization will allow isolation of different software environments at the physical resource level.",
-    "options": [
-      "True",
-      "False"
+    "optionsAr": [
+      "أجهزة افتراضية",
+      "البرمجيات كخدمة (SaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البنية التحتية كخدمة (IaaS)"
     ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 3
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:3:3",
-    "stem": "On of the Virtualization advantages is securing and/or isolating a network.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 3
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:3:4",
-    "stem": "Network virtualization decreased security since information is encapsulated in an additional layer.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 3
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:4:6",
-    "stem": "Problematic in computers were only able to run many processes at a time.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 4
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:4:7",
-    "stem": "XEN is a hypervisor managed by google.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 4
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:4:8",
-    "stem": "Server virtualization operate several virtual servers sequentially on a single physical server.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 4
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:4:9",
-    "stem": "VMware is not considered as a solution for virtualization.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 4
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:4:10",
-    "stem": "If the physical machine fails in virtualization, several virtual environments are interrupted.",
-    "options": [
-      "True",
-      "False Unit Test (3)"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 4
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:5:2",
-    "stem": "Community Cloud consists on:",
-    "options": [
-      "Sharing external access by several independent",
-      "rganizations with common interests",
-      "Sharing infrastructure by unique organizations with common interests",
-      "Sharing infrastructure by several independent",
-      "rganizations with common interests",
-      "Sharing infrastructure by several independent",
-      "rganizations with non-common interests"
-    ],
-    "answer": "Sharing infrastructure by several independent",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 5
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:5:3",
-    "stem": "IaaS (Infrastructure as a Service), is a service related to providing software.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 5
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:5:4",
-    "stem": "PaaS (Platform as a Service), is a service related to providing software.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 5
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:5:5",
-    "stem": "SLA (Service Level agreement) based is considered as a part of technical aspect.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 5
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:5:6",
-    "stem": "Agility is considered as a part of technical aspect.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 5
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:6:7",
-    "stem": "In public cloud, consumer and the service provider are from:",
-    "options": [
-      "A. Different organizations",
-      "B. Unique organization",
-      "C. Specified organisation",
-      "D. B and C"
-    ],
-    "answer": "A. Different organizations",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 6
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:6:8",
-    "stem": "PaaS (Platform as a Service), is a service related to cloud infrastructure.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 6
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:6:9",
-    "stem": "Hybrid Cloud could be any combination of the three types : public, private and community.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 6
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:6:10",
-    "stem": "In SaaS (Software as a Service), there is more data migration.",
-    "options": [
-      "True",
-      "False Unit 4"
-    ],
-    "answer": "False Unit 4",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 6
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:14:1",
-    "stem": "The characteristics of any distributed systems should ensure:",
-    "options": [
-      "Only flexibility",
-      "Only transparency",
-      "Only reliability",
-      "A+B+C"
-    ],
-    "answer": "A+B+C",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 14
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:14:2",
-    "stem": "Clients participating in the grid computing can be located in:",
-    "options": [
-      "One machine",
-      "Unique environment",
-      "Specific environment",
-      "Completely different environments"
-    ],
-    "answer": "Completely different environments",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 14
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:14:3",
-    "stem": "One of the disadvantages of grid computing is:",
-    "options": [
-      "The impossibility of predicting in advance the actual resources at a given time",
-      "The possibility of predicting in advance the actual resources at a given time",
-      "The possibility of predicting in advance the actual resources at any time",
-      "The impossibility of predicting in advance the actual resources at any time"
-    ],
-    "answer": "The impossibility of predicting in advance the actual resources at a given time",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 14
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:15:4",
-    "stem": "In grid computing the computation complexity is a minor problem",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 15
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:15:5",
-    "stem": "The best solution to solve the computation complexity problem in grid computing is to use the distributed computing",
-    "options": [
-      "Ture",
-      "False"
-    ],
-    "answer": "Ture",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 15
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:15:6",
-    "stem": "Criticality and performance means simplicity",
-    "options": [
-      "f deployment",
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 15
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:15:7",
-    "stem": "Criticality and performance means improving change management",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 15
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:15:8",
-    "stem": "Criticality and performance means optimizing physical capacity",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 15
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:15:9",
-    "stem": "Criticality and performance means improved load balancing",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 15
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:16:1",
-    "stem": "In application virtualization, there are the following layers:",
-    "options": [
-      "Only virtual layer and operating system",
-      "Only virtual layer and material",
-      "Only operating system and material",
-      "Virtual layer and operating system and material"
-    ],
-    "answer": "Virtual layer and operating system and material",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 16
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:16:3",
-    "stem": "Server virtualization Operate several:",
-    "options": [
-      "virtual servers simultaneously on a single physical server",
-      "Real servers simultaneously on a single physical server",
-      "virtual servers sequentially on a single physical server",
-      "virtual servers sequentially on different physical server"
-    ],
-    "answer": "virtual servers simultaneously on a single physical server",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 16
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:17:5",
-    "stem": "Virtualization can be as:",
-    "options": [
-      "Full Virtualization",
-      "Para-Virtualization",
-      "Partitioning",
-      "A or B or C"
-    ],
-    "answer": "A or B or C",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 17
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:17:6",
-    "stem": "The goal establishing XEN was to host:",
-    "options": [
-      "100 guest systems on a single physical machine",
-      "Million guest systems on a single physical machine",
-      "100 guest systems on different physical machine",
-      "Million guest systems on different physical machine"
-    ],
-    "answer": "100 guest systems on a single physical machine",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 17
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:17:64",
-    "stem": "✓ 64-bit hypervisor o 512-bit hypervisor",
-    "options": [
-      "64-bit hypervisor",
-      "512-bit hypervisor"
-    ],
-    "answer": "64-bit hypervisor",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 17
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:17:8",
-    "stem": "Cloud Broker is one of the main cloud components:",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 17
-  },
-  {
-    "id": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf:18:10",
-    "stem": "Deployment is automated in PaaS:",
-    "options": [
-      "True",
-      "False Homework 2"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية اختبار الوحدات +الواجب+النشاط+الاختبار الشهري .pdf",
-    "page": 18
-  },
-  {
-    "id": "الحوسبة السحابية تجميعة مشعل.pdf:2:7",
-    "stem": "One of the disadvantages of grid computing is that:",
-    "options": [
-      "Customers do not have centralized administration.",
-      "Customers have centralized administration.",
-      "Customers do not have decentralized administration.",
-      "Customers have decentralized administration."
-    ],
-    "answer": "Customers do not have centralized administration.",
-    "source": "الحوسبة السحابية تجميعة مشعل.pdf",
-    "page": 2
-  },
-  {
-    "id": "الحوسبة السحابية تجميعة مشعل.pdf:2:10",
-    "stem": "Distributed computing can be considered as a solution to resolve the Computation complexity in grid computing.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية تجميعة مشعل.pdf",
-    "page": 2
-  },
-  {
-    "id": "الحوسبة السحابية تجميعة مشعل.pdf:3:5",
-    "stem": "Cost in virtualization consists in.",
-    "options": [
-      "Reducing only the number of servers",
-      "Reducing only the network hardware",
-      "Reducing only the power consumption",
-      "A and B and C"
-    ],
-    "answer": "A and B and C",
-    "source": "الحوسبة السحابية تجميعة مشعل.pdf",
-    "page": 3
-  },
-  {
-    "id": "الحوسبة السحابية تجميعة مشعل.pdf:3:10",
-    "stem": "If the physical machine fails in virtualization, several virtual environments are interrupted.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "True",
-    "source": "الحوسبة السحابية تجميعة مشعل.pdf",
-    "page": 3
-  },
-  {
-    "id": "الحوسبة السحابية تجميعة مشعل.pdf:4:1",
-    "stem": "SaaS (Software as a Service), is a service related to cloud infrastructure.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية تجميعة مشعل.pdf",
-    "page": 4
-  },
-  {
-    "id": "الحوسبة السحابية تجميعة مشعل.pdf:4:10",
-    "stem": "In SaaS (Software as a Service), there is more data migration.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": "False",
-    "source": "الحوسبة السحابية تجميعة مشعل.pdf",
-    "page": 4
+    "answer": "C- PaaS",
+    "source": "IMG_1900.jpeg",
+    "page": 1
   }
 ]
