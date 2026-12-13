@@ -398,5 +398,205 @@
     "answer": "B- Shared resources",
     "source": "IMG_1910.jpeg",
     "page": 1
+  },
+  {
+    "id": "img-q21",
+    "stem": "Which of the following hypervisors would provide the best performance for a host machine?",
+    "stemAr": "أيٌّ من برامج مراقبة الأجهزة الافتراضية التالية يوفر أفضل أداء للجهاز المضيف؟",
+    "options": [
+      "B- Type 2",
+      "C- Open source",
+      "D- Proprietary",
+      "A- Type 1"
+    ],
+    "optionsAr": [
+      "النوع الثاني",
+      "مفتوح المصدر",
+      "مملوك تجاريًا",
+      "النوع الأول"
+    ],
+    "answer": "A- Type 1",
+    "source": "IMG_1912.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q22",
+    "stem": "Which of the following would be a requirement when planning the compute resources for a host computer?",
+    "stemAr": "أيٌّ مما يلي يُعد متطلبًا عند التخطيط لموارد الحوسبة لجهاز مضيف؟",
+    "options": [
+      "C- The host computer must be running a support operating system.",
+      "B- The host computer must have enough compute resources to support the virtual machine workload.",
+      "A- The host computer does not need to have enough compute resources to support the virtual machine workload.",
+      "D- The number of virtual machines running Microsoft Windows must be known."
+    ],
+    "optionsAr": [
+      "يجب أن يعمل الجهاز المضيف بنظام تشغيل داعم.",
+      "يجب أن تتوفر في الجهاز المضيف موارد حوسبة كافية لدعم حمل عمل الجهاز الافتراضي.",
+      "لا يحتاج الجهاز المضيف إلى موارد حوسبة كافية لدعم حمل عمل الجهاز الافتراضي.",
+      "يجب معرفة عدد الأجهزة الافتراضية التي تشغل Microsoft Windows."
+    ],
+    "answer": "B- The host computer must have enough compute resources to support the virtual machine workload.",
+    "source": "IMG_1913.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q23",
+    "stem": "You are deploying two virtual servers. One of the virtual servers is a heavily used database server, and the other is a lightly used print server. What virtual CPU configuration would you recommend?",
+    "stemAr": "تنشر خادمين افتراضيين: أحدهما خادم قاعدة بيانات كثير الاستخدام، والآخر خادم طباعة قليل الاستخدام. ما تكوين وحدات المعالجة الافتراضية الذي توصي به؟",
+    "options": [
+      "B- Two virtual CPUs for the database server and two virtual CPUs for the print server",
+      "D- Three virtual CPUs for the print server and two virtual CPUs for the database server",
+      "A- One virtual CPU for the database server and two virtual CPUs for the print server",
+      "C- Two virtual CPUs for the database server and one virtual CPU for the print server"
+    ],
+    "optionsAr": [
+      "وحدتا CPU افتراضيتان لخادم قاعدة البيانات ووحدتان لخادم الطباعة.",
+      "ثلاث وحدات CPU افتراضية لخادم الطباعة ووحدتان لخادم قاعدة البيانات.",
+      "وحدة CPU افتراضية واحدة لخادم قاعدة البيانات ووحدتان لخادم الطباعة.",
+      "وحدتا CPU افتراضيتان لخادم قاعدة البيانات ووحدة واحدة لخادم الطباعة."
+    ],
+    "answer": "C- Two virtual CPUs for the database server and one virtual CPU for the print server",
+    "source": "IMG_1914.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q24",
+    "stem": "What type of hypervisor is provided to an enterprise to use without cost?",
+    "stemAr": "ما نوع برنامج مراقبة الأجهزة الافتراضية الذي يُتاح للمؤسسة لاستخدامه دون تكلفة؟",
+    "options": [
+      "B- Open source",
+      "D- Type 2",
+      "C- Type 1",
+      "A- Proprietary"
+    ],
+    "optionsAr": [
+      "مفتوح المصدر",
+      "النوع الثاني",
+      "النوع الأول",
+      "مملوك تجاريًا"
+    ],
+    "answer": "B- Open source",
+    "source": "IMG_1915.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q25",
+    "stem": "You would like to deploy a new task management system to your cloud. The vendor offers a virtual machine that has its software already installed and configured on it. What should you look for in the cloud portal to deploy this?",
+    "stemAr": "تريد نشر نظام جديد لإدارة المهام على السحابة، ويقدم المورد جهازًا افتراضيًا مثبتًا عليه البرنامج ومهيأً مسبقًا. ما الذي تبحث عنه في بوابة السحابة لنشره؟",
+    "options": [
+      "B- Solution template",
+      "D- Software download link",
+      "C- VDI image",
+      "A- Custom image"
+    ],
+    "optionsAr": [
+      "قالب حل",
+      "رابط تنزيل البرنامج",
+      "صورة بنية سطح مكتب افتراضي (VDI)",
+      "صورة مخصصة"
+    ],
+    "answer": "B- Solution template",
+    "source": "IMG_1916.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q26",
+    "stem": "Which of the following hypervisors runs on a bare-metal system?",
+    "stemAr": "أيٌّ من برامج مراقبة الأجهزة الافتراضية التالية يعمل مباشرة على العتاد؟",
+    "options": [
+      "D- Type 2",
+      "B- Proprietary",
+      "C- Type 1",
+      "A- Open source"
+    ],
+    "optionsAr": [
+      "النوع الثاني",
+      "مملوك تجاريًا",
+      "النوع الأول",
+      "مفتوح المصدر"
+    ],
+    "answer": "C- Type 1",
+    "source": "IMG_1917.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q27",
+    "stem": "An administrator is testing a variety of operating systems while performing other functions like surfing the Internet and word processing. What type of hypervisor is the admin most likely using?",
+    "stemAr": "يختبر مسؤول عدة أنظمة تشغيل بالتزامن مع تصفح الإنترنت واستخدام معالج النصوص. ما نوع برنامج مراقبة الأجهزة الافتراضية الذي يستخدمه غالبًا؟",
+    "options": [
+      "D- Open source",
+      "C- Type 2",
+      "B- Enterprise hypervisor",
+      "A- Type 1"
+    ],
+    "optionsAr": [
+      "مفتوح المصدر",
+      "النوع الثاني",
+      "برنامج مراقبة مؤسسي",
+      "النوع الأول"
+    ],
+    "answer": "C- Type 2",
+    "source": "IMG_1918.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q28",
+    "stem": "Which of the following virtualization technologies groups multiple network storage devices into a single storage unit that can be managed from a central console and used by a virtual machine or host computer?",
+    "stemAr": "أي تقنية افتراضية تجمع عدة أجهزة تخزين شبكية في وحدة تخزين واحدة تُدار من لوحة مركزية وتستخدمها آلة افتراضية أو جهاز مضيف؟",
+    "options": [
+      "C- Virtual NIC",
+      "D- Storage virtualization",
+      "A- Virtual switch",
+      "B- Virtual HBA"
+    ],
+    "optionsAr": [
+      "بطاقة شبكة افتراضية",
+      "افتراضية التخزين",
+      "مبدّل افتراضي",
+      "محوّل ناقل مضيف افتراضي"
+    ],
+    "answer": "D- Storage virtualization",
+    "source": "IMG_1919.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q29",
+    "stem": "Which type of memory allows a virtual machine to start with a smaller amount of memory and increase it based on the workload of the virtual machine?",
+    "stemAr": "أي نوع من الذاكرة يسمح للجهاز الافتراضي بالبدء بذاكرة أقل ثم زيادتها وفق حمل عمله؟",
+    "options": [
+      "B- Static memory",
+      "A- Startup RAM",
+      "D- Dynamic memory",
+      "C- Virtual memory"
+    ],
+    "optionsAr": [
+      "ذاكرة ثابتة",
+      "ذاكرة بدء التشغيل",
+      "ذاكرة ديناميكية",
+      "ذاكرة افتراضية"
+    ],
+    "answer": "D- Dynamic memory",
+    "source": "IMG_1920.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q30",
+    "stem": "You are evaluating which technology is best suited for virtualizing a server operating system for personal use on a desktop computer. Which of the following technologies would you recommend?",
+    "stemAr": "تقيّم التقنية الأنسب لافتراضية نظام تشغيل خادم للاستخدام الشخصي على حاسوب مكتبي. أي تقنية توصي بها؟",
+    "options": [
+      "C- SAN",
+      "A- Type 1",
+      "B- Type 2",
+      "D- RAID 6"
+    ],
+    "optionsAr": [
+      "شبكة منطقة التخزين (SAN)",
+      "النوع الأول",
+      "النوع الثاني",
+      "RAID 6"
+    ],
+    "answer": "B- Type 2",
+    "source": "IMG_1921.jpeg",
+    "page": 1
   }
 ]
