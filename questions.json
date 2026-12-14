@@ -998,5 +998,205 @@
     "answer": "D. HTTPS over port 443",
     "source": "IMG_1941.jpeg",
     "page": 1
+  },
+  {
+    "id": "img-q51",
+    "stem": "Which of the following alerting methods can be configured to send an e-mail when a certain alert is triggered?",
+    "stemAr": "أي من طرق التنبيه التالية يمكن إعدادها لإرسال بريد إلكتروني عند تفعيل تنبيه معين؟",
+    "options": [
+      "D- Syslog",
+      "C- SNMP",
+      "A- SMTP",
+      "B- SMS"
+    ],
+    "optionsAr": [
+      "سجل النظام (Syslog)",
+      "بروتوكول إدارة الشبكات (SNMP)",
+      "بروتوكول نقل البريد البسيط (SMTP)",
+      "رسالة نصية (SMS)"
+    ],
+    "answer": "A- SMTP",
+    "source": "IMG_1942.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q52",
+    "stem": "Which of the following defines the rule sets by which users and administrators must abide?",
+    "stemAr": "أي مما يلي يحدد مجموعات القواعد التي يجب على المستخدمين والمسؤولين الالتزام بها؟",
+    "options": [
+      "A- Procedures",
+      "C- Policies",
+      "B- Change management",
+      "D- Trending"
+    ],
+    "optionsAr": [
+      "الإجراءات",
+      "السياسات",
+      "إدارة التغيير",
+      "الاتجاهات"
+    ],
+    "answer": "C- Policies",
+    "source": "IMG_1943.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q53",
+    "stem": "Which device would be used to identify potentially malicious activity on a network?",
+    "stemAr": "أي جهاز يُستخدم للتعرّف على الأنشطة التي قد تكون خبيثة على الشبكة؟",
+    "options": [
+      "B- DLP",
+      "A- IAM",
+      "D- IDS/IPS",
+      "C- WAF"
+    ],
+    "optionsAr": [
+      "منع فقدان البيانات (DLP)",
+      "إدارة الهوية والوصول (IAM)",
+      "نظام كشف/منع التسلل (IDS/IPS)",
+      "جدار حماية تطبيقات الويب (WAF)"
+    ],
+    "answer": "D- IDS/IPS",
+    "source": "IMG_1944.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q54",
+    "stem": "Which best practice configures host computers so that they are not vulnerable to attack?",
+    "stemAr": "أي ممارسة مثلى تهيئ أجهزة المضيف بحيث لا تكون عرضة للهجمات؟",
+    "options": [
+      "B- Penetration test",
+      "D- PKI",
+      "A- Vulnerability assessment",
+      "C- Hardening"
+    ],
+    "optionsAr": [
+      "اختبار الاختراق",
+      "البنية التحتية للمفاتيح العامة (PKI)",
+      "تقييم الثغرات",
+      "تقوية الأنظمة (Hardening)"
+    ],
+    "answer": "C- Hardening",
+    "source": "IMG_1945.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q55",
+    "stem": "Which landscape is used for testing small changes made to code immediately after development?",
+    "stemAr": "أي بيئة تُستخدم لاختبار التغييرات الصغيرة على الشفرة مباشرة بعد تطويرها؟",
+    "options": [
+      "A- Development",
+      "B- Quality assurance",
+      "C- Testing",
+      "D- Production"
+    ],
+    "optionsAr": [
+      "بيئة التطوير",
+      "ضمان الجودة",
+      "الاختبار",
+      "الإنتاج"
+    ],
+    "answer": "A- Development",
+    "source": "IMG_1946.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q56",
+    "stem": "When should maintenance windows be scheduled?",
+    "stemAr": "متى ينبغي جدولة فترات الصيانة؟",
+    "options": [
+      "A- In the morning",
+      "D- When they will least affect customers",
+      "B- In the evening",
+      "C- On weekends"
+    ],
+    "optionsAr": [
+      "في الصباح",
+      "في الوقت الذي يكون فيه تأثيرها على العملاء أقل ما يمكن",
+      "في المساء",
+      "في عطلة نهاية الأسبوع"
+    ],
+    "answer": "D- When they will least affect customers",
+    "source": "IMG_1947.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q57",
+    "stem": "You are invited to join an IT meeting where the merits and pitfalls of cloud computing are being debated. Your manager conveys her concerns about data confidentiality for cloud storage. What can be done to secure data stored in the cloud?",
+    "stemAr": "دُعيت إلى اجتماع لتقنية المعلومات يناقش مزايا الحوسبة السحابية ومخاطرها، وأبدت مديرتك قلقها بشأن سرية البيانات المخزنة سحابيًا. ما الإجراء الذي يحمي البيانات؟",
+    "options": [
+      "A- Encrypt the data.",
+      "B- Digitally sign the data.",
+      "D- Change default passwords.",
+      "C- Use a stream cipher."
+    ],
+    "optionsAr": [
+      "تشفير البيانات.",
+      "توقيع البيانات رقميًا.",
+      "تغيير كلمات المرور الافتراضية.",
+      "استخدام تشفير تدفقي."
+    ],
+    "answer": "A- Encrypt the data.",
+    "source": "IMG_1948.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q58",
+    "stem": "Capacity management has responsibility for ensuring that the capacity of the IT service is optimally matched to what?",
+    "stemAr": "تقع على عاتق إدارة السعة مسؤولية ضمان توافق سعة خدمة تقنية المعلومات على النحو الأمثل مع ماذا؟",
+    "options": [
+      "D- Availability",
+      "C- Procedures",
+      "B- Future trends",
+      "A- Demand"
+    ],
+    "optionsAr": [
+      "التوافر",
+      "الإجراءات",
+      "الاتجاهات المستقبلية",
+      "الطلب"
+    ],
+    "answer": "A- Demand",
+    "source": "IMG_1949.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q59",
+    "stem": "Which device would be used in front of a cloud application to prevent web application attacks such as cross-site scripting (XSS) and SQL injection?",
+    "stemAr": "أي جهاز يوضع أمام تطبيق سحابي لمنع هجمات تطبيقات الويب مثل البرمجة عبر المواقع (XSS) وحقن SQL؟",
+    "options": [
+      "B- DLP",
+      "C- WAF",
+      "A- IAM",
+      "D- IDS/IPS"
+    ],
+    "optionsAr": [
+      "منع فقدان البيانات (DLP)",
+      "جدار حماية تطبيقات الويب (WAF)",
+      "إدارة الهوية والوصول (IAM)",
+      "نظام كشف/منع التسلل (IDS/IPS)"
+    ],
+    "answer": "C- WAF",
+    "source": "IMG_1950.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q60",
+    "stem": "Which service does a firewall use to segment traffic into different zones?",
+    "stemAr": "أي خدمة يستخدمها جدار الحماية لتقسيم حركة المرور إلى مناطق مختلفة؟",
+    "options": [
+      "D- NAT/PAT",
+      "B- ACL",
+      "A- DMZ",
+      "C- Port/service"
+    ],
+    "optionsAr": [
+      "ترجمة عناوين الشبكة/المنافذ (NAT/PAT)",
+      "قائمة التحكم بالوصول (ACL)",
+      "منطقة منزوعة السلاح (DMZ)",
+      "المنفذ/الخدمة"
+    ],
+    "answer": "A- DMZ",
+    "source": "IMG_1951.jpeg",
+    "page": 1
   }
 ]
