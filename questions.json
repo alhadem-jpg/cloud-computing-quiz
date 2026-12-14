@@ -598,5 +598,405 @@
     "answer": "B- Type 2",
     "source": "IMG_1921.jpeg",
     "page": 1
+  },
+  {
+    "id": "img-q31",
+    "stem": "Which statement would identify the primary difference between NAS and DAS?",
+    "stemAr": "ما العبارة التي تحدد الفرق الأساسي بين NAS وDAS؟",
+    "options": [
+      "B- DAS provides fault tolerance.",
+      "A- NAS cannot be shared and accessed by multiple computers.",
+      "D- NAS uses an HBA and DAS does not.",
+      "C- DAS does not connect to networked storage devices."
+    ],
+    "optionsAr": [
+      "يوفر DAS تحمّلًا للأعطال.",
+      "لا يمكن مشاركة NAS والوصول إليه من عدة حواسيب.",
+      "يستخدم NAS محول HBA بينما لا يستخدمه DAS.",
+      "لا يتصل DAS بأجهزة التخزين الشبكية."
+    ],
+    "answer": "C- DAS does not connect to networked storage devices.",
+    "source": "IMG_1922.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q32",
+    "stem": "You have been given a drive space requirement of 2TB for a production file server. Which type of disk would you recommend for this project if cost is a primary concern?",
+    "stemAr": "لديك متطلب مساحة تخزين قدره 2 تيرابايت لخادم ملفات إنتاجي. أي نوع قرص توصي به إذا كانت التكلفة هي الأولوية؟",
+    "options": [
+      "A- SSD",
+      "B- Tape",
+      "C- HDD",
+      "D- VLAN"
+    ],
+    "optionsAr": [
+      "قرص SSD",
+      "شريط تخزين",
+      "قرص HDD",
+      "شبكة VLAN"
+    ],
+    "answer": "C- HDD",
+    "source": "IMG_1923.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q33",
+    "stem": "Which type of storage system is directly attached to a computer and does not use a storage network between the computer and the storage system?",
+    "stemAr": "أي نوع من أنظمة التخزين يتصل مباشرة بالحاسوب ولا يستخدم شبكة تخزين بينهما؟",
+    "options": [
+      "D- Network share",
+      "A- NAS",
+      "B- SAN",
+      "C- DAS"
+    ],
+    "optionsAr": [
+      "مشاركة عبر الشبكة",
+      "تخزين متصل بالشبكة NAS",
+      "شبكة منطقة التخزين SAN",
+      "تخزين متصل مباشرة DAS"
+    ],
+    "answer": "C- DAS",
+    "source": "IMG_1924.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q34",
+    "stem": "Which of the following characteristics describe a network attached storage (NAS) deployment?",
+    "stemAr": "أي من الخصائص التالية تصف نشر التخزين المتصل بالشبكة (NAS)؟",
+    "options": [
+      "B- Requires specialized skill sets for administrators to support.",
+      "C- Delivers the best performance of any networked storage technologies",
+      "A- Requires expensive equipment to support",
+      "D- Provides great value by utilizing an existing network infrastructure"
+    ],
+    "optionsAr": [
+      "يتطلب مهارات متخصصة من المسؤولين لدعمه.",
+      "يقدم أفضل أداء بين تقنيات التخزين الشبكي.",
+      "يتطلب معدات باهظة لدعمه.",
+      "يوفر قيمة جيدة باستخدام بنية الشبكة الحالية."
+    ],
+    "answer": "D- Provides great value by utilizing an existing network infrastructure",
+    "source": "IMG_1925.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q35",
+    "stem": "What RAID level would be used for a database file that requires minimum write requests to the database, a large amount of read requests to the database, and fault tolerance for the database?",
+    "stemAr": "ما مستوى RAID المناسب لملف قاعدة بيانات يحتاج أقل عدد من عمليات الكتابة، وعددًا كبيرًا من عمليات القراءة، مع تحمّل الأعطال؟",
+    "options": [
+      "A- RAID 10",
+      "B- RAID 1",
+      "D- RAID 0",
+      "C- RAID 5"
+    ],
+    "optionsAr": [
+      "RAID 10",
+      "RAID 1",
+      "RAID 0",
+      "RAID 5"
+    ],
+    "answer": "C- RAID 5",
+    "source": "IMG_1926.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q36",
+    "stem": "Which type of storage device has no moving parts?",
+    "stemAr": "أي نوع من أجهزة التخزين لا يحتوي على أجزاء متحركة؟",
+    "options": [
+      "D- SCSI",
+      "A- HDD",
+      "C- Tape",
+      "B- SSD"
+    ],
+    "optionsAr": [
+      "واجهة SCSI",
+      "قرص HDD",
+      "شريط تخزين",
+      "قرص SSD"
+    ],
+    "answer": "B- SSD",
+    "source": "IMG_1927.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q37",
+    "stem": "Which of the following storage device interface types is the most difficult to configure?",
+    "stemAr": "أي من أنواع واجهات أجهزة التخزين التالية هو الأصعب في الإعداد؟",
+    "options": [
+      "B- SAS",
+      "D- SCSI",
+      "C- SATA",
+      "A- IDE"
+    ],
+    "optionsAr": [
+      "SAS",
+      "SCSI",
+      "SATA",
+      "IDE"
+    ],
+    "answer": "D- SCSI",
+    "source": "IMG_1928.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q38",
+    "stem": "If price is not a factor, which type of storage device interface would you recommend for connecting to a corporate SAN?",
+    "stemAr": "إذا لم تكن التكلفة عاملًا، فأي واجهة جهاز تخزين توصي بها للاتصال بشبكة SAN مؤسسية؟",
+    "options": [
+      "A- IDE",
+      "C- SATA",
+      "B- SCSI",
+      "D- FC"
+    ],
+    "optionsAr": [
+      "IDE",
+      "SATA",
+      "SCSI",
+      "قناة الألياف FC"
+    ],
+    "answer": "D- FC",
+    "source": "IMG_1929.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q39",
+    "stem": "Which of the following statements can be considered a benefit of using RAID for storage solutions?",
+    "stemAr": "أي عبارة مما يلي تُعد فائدة لاستخدام RAID في حلول التخزين؟",
+    "options": [
+      "A- It is more expensive than other storage solutions that do not include RAID.",
+      "D- It is complex to set up and maintain.",
+      "B- It provides degraded performance, scalability, and reliability.",
+      "C- It provides superior performance, improved resiliency, and lower costs."
+    ],
+    "optionsAr": [
+      "تكلفته أعلى من حلول التخزين الأخرى التي لا تستخدم RAID.",
+      "إعداده وصيانته معقدان.",
+      "يقدم أداءً وقابلية توسع وموثوقية أقل.",
+      "يقدم أداءً أفضل ومرونة أعلى وتكاليف أقل."
+    ],
+    "answer": "C- It provides superior performance, improved resiliency, and lower costs.",
+    "source": "IMG_1930.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q40",
+    "stem": "Which type of storage device would be used primarily for off-site storage and archiving?",
+    "stemAr": "أي نوع من أجهزة التخزين يُستخدم أساسًا للتخزين خارج الموقع والأرشفة؟",
+    "options": [
+      "A- HDD",
+      "D- SCSI",
+      "B- SSD",
+      "C- Tape"
+    ],
+    "optionsAr": [
+      "قرص HDD",
+      "واجهة SCSI",
+      "قرص SSD",
+      "شريط تخزين"
+    ],
+    "answer": "C- Tape",
+    "source": "IMG_1931.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q41",
+    "stem": "Which process allows a router to modify packets so that multiple devices can share a single public IP address?",
+    "stemAr": "ما العملية التي تتيح للموجّه تعديل الحزم بحيث تشترك عدة أجهزة في عنوان IP عام واحد؟",
+    "options": [
+      "D. Subnetting",
+      "C. VLAN",
+      "B. DNS",
+      "A. NAT"
+    ],
+    "optionsAr": [
+      "تقسيم الشبكة إلى شبكات فرعية",
+      "شبكة محلية افتراضية (VLAN)",
+      "نظام أسماء النطاقات (DNS)",
+      "ترجمة عناوين الشبكة (NAT)"
+    ],
+    "answer": "A. NAT",
+    "source": "IMG_1932.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q42",
+    "stem": "Which of the following IP addresses is in a private IP range?",
+    "stemAr": "أي عنوان IP مما يلي يقع ضمن نطاق عناوين IP الخاصة؟",
+    "options": [
+      "B. 10.10.10.10",
+      "C. 72.64.53.89",
+      "D. 173.194.96.3",
+      "A. 12.152.36.9"
+    ],
+    "optionsAr": [
+      "10.10.10.10",
+      "72.64.53.89",
+      "173.194.96.3",
+      "12.152.36.9"
+    ],
+    "answer": "B. 10.10.10.10",
+    "source": "IMG_1933.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q43",
+    "stem": "Which of the following technologies allows you to logically segment a LAN into different broadcast domains?",
+    "stemAr": "أي تقنية مما يلي تتيح تقسيم الشبكة المحلية منطقيًا إلى نطاقات بث مختلفة؟",
+    "options": [
+      "A. MAN",
+      "B. WAN",
+      "D. SAN",
+      "C. VLAN"
+    ],
+    "optionsAr": [
+      "شبكة منطقة حضرية (MAN)",
+      "شبكة واسعة (WAN)",
+      "شبكة منطقة تخزين (SAN)",
+      "شبكة محلية افتراضية (VLAN)"
+    ],
+    "answer": "C. VLAN",
+    "source": "IMG_1934.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q44",
+    "stem": "You administer a website that receives thousands of hits per second. You notice the web server hosting the website is operating at close to capacity. What solution would you recommend to improve the performance of the website?",
+    "stemAr": "تدير موقعًا يستقبل آلاف الزيارات في الثانية، ولاحظت أن خادم الويب يعمل قرب أقصى سعته. ما الحل الذي توصي به لتحسين أداء الموقع؟",
+    "options": [
+      "A. Caching",
+      "C. Compression",
+      "B. Network load balancing",
+      "D. Network bandwidth"
+    ],
+    "optionsAr": [
+      "التخزين المؤقت",
+      "ضغط البيانات",
+      "موازنة أحمال الشبكة",
+      "عرض نطاق الشبكة"
+    ],
+    "answer": "B. Network load balancing",
+    "source": "IMG_1935.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q45",
+    "stem": "Which protocol is responsible for transferring e-mail messages from one mail server to another over the Internet?",
+    "stemAr": "أي بروتوكول مسؤول عن نقل رسائل البريد الإلكتروني من خادم بريد إلى آخر عبر الإنترنت؟",
+    "options": [
+      "B. HTTPS",
+      "C. FTP",
+      "A. DNS",
+      "D. SMTP"
+    ],
+    "optionsAr": [
+      "HTTPS",
+      "FTP",
+      "DNS",
+      "SMTP"
+    ],
+    "answer": "D. SMTP",
+    "source": "IMG_1936.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q46",
+    "stem": "Which of the following terms defines the amount of data that can be sent across a network at a given time?",
+    "stemAr": "أي مصطلح مما يلي يعرّف كمية البيانات التي يمكن إرسالها عبر الشبكة في وقت محدد؟",
+    "options": [
+      "D. Network load balancing",
+      "A. Network latency",
+      "C. Compression",
+      "B. Bandwidth"
+    ],
+    "optionsAr": [
+      "موازنة أحمال الشبكة",
+      "زمن استجابة الشبكة",
+      "ضغط البيانات",
+      "عرض النطاق الترددي"
+    ],
+    "answer": "B. Bandwidth",
+    "source": "IMG_1937.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q47",
+    "stem": "You are reviewing a cloud service contract to determine if it is the right fit. Which section would you review to determine the maximum amount of downtime allotted in the contract?",
+    "stemAr": "تراجع عقد خدمة سحابية لتحديد مدى ملاءمته. أي قسم تراجعه لمعرفة الحد الأقصى للتوقف المسموح به في العقد؟",
+    "options": [
+      "C. SLA",
+      "A. Data privacy and security provisions",
+      "B. Indemnification",
+      "D. Force majeure"
+    ],
+    "optionsAr": [
+      "اتفاقية مستوى الخدمة (SLA)",
+      "بنود خصوصية البيانات وأمنها",
+      "التعويض",
+      "القوة القاهرة"
+    ],
+    "answer": "C. SLA",
+    "source": "IMG_1938.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q48",
+    "stem": "Which of the following causes network performance to deteriorate and delays network response time?",
+    "stemAr": "أي مما يلي يسبب تدهور أداء الشبكة ويؤخر زمن استجابتها؟",
+    "options": [
+      "C. Network bandwidth",
+      "B. Caching",
+      "A. Network latency",
+      "D. High CPU and memory usage"
+    ],
+    "optionsAr": [
+      "عرض نطاق الشبكة",
+      "التخزين المؤقت",
+      "زمن استجابة الشبكة",
+      "ارتفاع استخدام المعالج والذاكرة"
+    ],
+    "answer": "A. Network latency",
+    "source": "IMG_1939.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q49",
+    "stem": "In a network environment ______ is responsible for assigning IP addresses to computers and ______ is responsible for resolving those IP addresses to names.",
+    "stemAr": "في بيئة الشبكة، ______ مسؤول عن تعيين عناوين IP للحواسيب، و______ مسؤول عن تحويل عناوين IP إلى أسماء.",
+    "options": [
+      "A. DNS, DHCP",
+      "B. DHCP, DNS",
+      "D. DHCP, SMTP",
+      "C. HTTP, DNS"
+    ],
+    "optionsAr": [
+      "DNS ثم DHCP",
+      "DHCP ثم DNS",
+      "DHCP ثم SMTP",
+      "HTTP ثم DNS"
+    ],
+    "answer": "B. DHCP, DNS",
+    "source": "IMG_1940.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q50",
+    "stem": "Which of the following protocols and ports is used to secure communication over the Internet?",
+    "stemAr": "أي بروتوكول ومنفذ مما يلي يُستخدم لتأمين الاتصال عبر الإنترنت؟",
+    "options": [
+      "A. HTTP over port 80",
+      "C. FTP over port 21",
+      "D. HTTPS over port 443",
+      "B. SMTP over port 25"
+    ],
+    "optionsAr": [
+      "HTTP عبر المنفذ 80",
+      "FTP عبر المنفذ 21",
+      "HTTPS عبر المنفذ 443",
+      "SMTP عبر المنفذ 25"
+    ],
+    "answer": "D. HTTPS over port 443",
+    "source": "IMG_1941.jpeg",
+    "page": 1
   }
 ]
