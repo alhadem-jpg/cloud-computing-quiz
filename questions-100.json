@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "img-q1",
+    "stem": "Which of the following statements is a benefit of a hybrid cloud?",
+    "stemAr": "أي العبارات التالية تُعد ميزة للسحابة الهجينة؟",
+    "options": [
+      "A- Data security management",
+      "C- Dependency of internal IT department",
+      "D- Complex networking",
+      "B- Requirement of a major financial investment"
+    ],
+    "optionsAr": [
+      "إدارة أمن البيانات",
+      "الاعتماد على قسم تقنية المعلومات الداخلي",
+      "تعقيد الشبكات",
+      "الحاجة إلى استثمار مالي كبير"
+    ],
+    "answer": "A- Data security management",
+    "source": "IMG_1891.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q2",
+    "stem": "Which of the following would be considered an example of IaaS?",
+    "stemAr": "أيٌّ مما يلي يُعد مثالًا على IaaS؟",
+    "options": [
+      "D- A database that is hosted in the cloud",
+      "A- Providing productivity software for use over the Internet",
+      "C- Providing hardware resources over the Internet",
+      "B- A multiuser program that is hosted by a third party"
+    ],
+    "optionsAr": [
+      "قاعدة بيانات مستضافة في السحابة",
+      "توفير برامج إنتاجية للاستخدام عبر الإنترنت",
+      "توفير موارد الأجهزة عبر الإنترنت",
+      "برنامج متعدد المستخدمين تستضيفه جهة خارجية"
+    ],
+    "answer": "C- Providing hardware resources over the Internet",
+    "source": "IMG_1892.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q3",
+    "stem": "Which term is used to define the increasing number of services delivered over the Internet?",
+    "stemAr": "ما المصطلح المستخدم لوصف تزايد عدد الخدمات المقدمة عبر الإنترنت؟",
+    "options": [
+      "A- XaaS",
+      "B- CaaS",
+      "C- MaaS",
+      "D- C-MaaS"
+    ],
+    "optionsAr": [
+      "كل شيء كخدمة (XaaS)",
+      "الاتصالات كخدمة (CaaS)",
+      "التنقل كخدمة (MaaS)",
+      "الحوسبة كخدمة (C-MaaS)"
+    ],
+    "answer": "A- XaaS",
+    "source": "IMG_1893.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q4",
+    "stem": "Voice over IP (VoIP) is an example of what type of cloud service?",
+    "stemAr": "يُعد الصوت عبر بروتوكول الإنترنت (VoIP) مثالًا على أي نوع من الخدمات السحابية؟",
+    "options": [
+      "C- MaaS",
+      "B- PaaS",
+      "A- IaaS",
+      "D- CaaS"
+    ],
+    "optionsAr": [
+      "التنقل كخدمة (MaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البنية التحتية كخدمة (IaaS)",
+      "الاتصالات كخدمة (CaaS)"
+    ],
+    "answer": "D- CaaS",
+    "source": "IMG_1894.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q5",
+    "stem": "A cloud deployment has been created explicitly for the finance department. What type of cloud deployment would this be defined as?",
+    "stemAr": "تم إنشاء نشر سحابي خصيصًا لقسم المالية. ما نوع النشر السحابي الذي ينطبق عليه ذلك؟",
+    "options": [
+      "B- Hybrid cloud",
+      "C- Community cloud",
+      "A- Public cloud",
+      "D- Private cloud"
+    ],
+    "optionsAr": [
+      "سحابة هجينة",
+      "سحابة مجتمعية",
+      "سحابة عامة",
+      "سحابة خاصة"
+    ],
+    "answer": "D- Private cloud",
+    "source": "IMG_1895.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q6",
+    "stem": "Which of the following would be considered an advantage of cloud computing?",
+    "stemAr": "أيٌّ مما يلي يُعد ميزة للحوسبة السحابية؟",
+    "options": [
+      "D- Increased privacy for corporate data",
+      "A- Increased security",
+      "B- Ability to scale to meet growing usage demands",
+      "C- Ease of integrating equipment hosted in other data centers"
+    ],
+    "optionsAr": [
+      "زيادة خصوصية بيانات الشركة",
+      "زيادة الأمان",
+      "القدرة على التوسع لتلبية تزايد الطلب على الاستخدام",
+      "سهولة دمج المعدات المستضافة في مراكز بيانات أخرى"
+    ],
+    "answer": "B- Ability to scale to meet growing usage demands",
+    "source": "IMG_1896.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q7",
+    "stem": "Which of the following statements would be used to explain a private cloud but not a public cloud?",
+    "stemAr": "أي العبارات التالية تشرح السحابة الخاصة ولا تنطبق على السحابة العامة؟",
+    "options": [
+      "C- Requires users to pay a monthly fee to access services",
+      "D- Provides incremental scalability",
+      "B- Dedicated to a single organization",
+      "A- Used as a service via the Internet"
+    ],
+    "optionsAr": [
+      "تتطلب من المستخدمين دفع رسوم شهرية للوصول إلى الخدمات",
+      "توفر قابلية توسع تدريجية",
+      "مخصصة لمؤسسة واحدة",
+      "تُستخدم كخدمة عبر الإنترنت"
+    ],
+    "answer": "B- Dedicated to a single organization",
+    "source": "IMG_1897.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q8",
+    "stem": "What type of computing solution would be defined as a platform that is implemented within the corporate firewall and is under the control of the IT department?",
+    "stemAr": "ما نوع الحل الحاسوبي الذي يُنفّذ داخل جدار الحماية الخاص بالشركة ويكون تحت سيطرة قسم تقنية المعلومات؟",
+    "options": [
+      "C- VLAN",
+      "D- VPN",
+      "A- Private cloud",
+      "B- Public cloud"
+    ],
+    "optionsAr": [
+      "شبكة محلية افتراضية (VLAN)",
+      "شبكة خاصة افتراضية (VPN)",
+      "سحابة خاصة",
+      "سحابة عامة"
+    ],
+    "answer": "A- Private cloud",
+    "source": "IMG_1898.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q9",
+    "stem": "Which of the following cloud solutions provides only hardware and network resources to make up a cloud environment?",
+    "stemAr": "أي حل سحابي مما يلي يوفر موارد الأجهزة والشبكة فقط لتكوين بيئة سحابية؟",
+    "options": [
+      "B- CaaS",
+      "C- PaaS",
+      "A- SaaS",
+      "D- IaaS"
+    ],
+    "optionsAr": [
+      "الاتصالات كخدمة (CaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البرمجيات كخدمة (SaaS)",
+      "البنية التحتية كخدمة (IaaS)"
+    ],
+    "answer": "D- IaaS",
+    "source": "IMG_1899.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q10",
+    "stem": "Which of the following would give developers a place to build applications and services over the Internet?",
+    "stemAr": "أيٌّ مما يلي يوفر للمطورين مكانًا لبناء التطبيقات والخدمات عبر الإنترنت؟",
+    "options": [
+      "D- Virtual machines",
+      "B- SaaS",
+      "C- PaaS",
+      "A- IaaS"
+    ],
+    "optionsAr": [
+      "أجهزة افتراضية",
+      "البرمجيات كخدمة (SaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البنية التحتية كخدمة (IaaS)"
+    ],
+    "answer": "C- PaaS",
+    "source": "IMG_1900.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q11",
+    "stem": "Which one of these tasks is not a continuous integration task?",
+    "stemAr": "أيٌّ من هذه المهام لا يُعد من مهام التكامل المستمر؟",
+    "options": [
+      "D- Deploy",
+      "B- Build",
+      "C- Merge",
+      "A- Plan"
+    ],
+    "optionsAr": [
+      "النشر",
+      "البناء",
+      "الدمج",
+      "التخطيط"
+    ],
+    "answer": "D- Deploy",
+    "source": "IMG_1901.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q12",
+    "stem": "You are reviewing a cloud service contract to determine if it is the right fit. Which section would you review to determine the maximum amount of downtime allotted in the contract?",
+    "stemAr": "تراجع عقد خدمة سحابية لمعرفة مدى ملاءمته. أي قسم تراجعه لمعرفة الحد الأقصى للتوقف المسموح به في العقد؟",
+    "options": [
+      "D- Force majeure",
+      "C- SLA",
+      "B- Indemnification",
+      "A- Data privacy and security provisions"
+    ],
+    "optionsAr": [
+      "القوة القاهرة",
+      "اتفاقية مستوى الخدمة",
+      "التعويض",
+      "بنود خصوصية البيانات وأمنها"
+    ],
+    "answer": "C- SLA",
+    "source": "IMG_1902.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q13",
+    "stem": "Which one of these tasks is not a continuous delivery task?",
+    "stemAr": "أيٌّ من هذه المهام لا يُعد من مهام التسليم المستمر؟",
+    "options": [
+      "D- Deploy",
+      "A- Monitor",
+      "C- Maintain",
+      "B- Test"
+    ],
+    "optionsAr": [
+      "النشر",
+      "المراقبة",
+      "الصيانة",
+      "الاختبار"
+    ],
+    "answer": "B- Test",
+    "source": "IMG_1903.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q14",
+    "stem": "Which technology aids in provisioning the systems and resources required for deploying an application?",
+    "stemAr": "أي تقنية تساعد على توفير الأنظمة والموارد اللازمة لنشر تطبيق؟",
+    "options": [
+      "B- Infrastructure as code",
+      "C- Compiler",
+      "A- Software version control",
+      "D- Continuous integration"
+    ],
+    "optionsAr": [
+      "البنية التحتية كرمز",
+      "المُصرّف",
+      "التحكم في إصدارات البرمجيات",
+      "التكامل المستمر"
+    ],
+    "answer": "B- Infrastructure as code",
+    "source": "IMG_1904.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q15",
+    "stem": "Which of the following defines the rule sets by which users and administrators must abide?",
+    "stemAr": "أي مما يلي يحدد مجموعات القواعد التي يجب على المستخدمين والمسؤولين الالتزام بها؟",
+    "options": [
+      "A- Procedures",
+      "D- Trending",
+      "C- Policies",
+      "B- Change management"
+    ],
+    "optionsAr": [
+      "الإجراءات",
+      "الاتجاهات",
+      "السياسات",
+      "إدارة التغيير"
+    ],
+    "answer": "C- Policies",
+    "source": "IMG_1905.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q16",
+    "stem": "How does virtualization help to consolidate an organization’s infrastructure?",
+    "stemAr": "كيف تساعد المحاكاة الافتراضية على دمج البنية التحتية للمؤسسة؟",
+    "options": [
+      "C- It requires more operating system licenses.",
+      "B- It allows multiple applications to run on a single computer.",
+      "D- It does not allow for infrastructure consolidation and actually requires more compute resources.",
+      "A- It allows a single application to be run on a single computer."
+    ],
+    "optionsAr": [
+      "تتطلب المزيد من تراخيص أنظمة التشغيل.",
+      "تتيح تشغيل عدة تطبيقات على جهاز كمبيوتر واحد.",
+      "لا تسمح بدمج البنية التحتية وتتطلب موارد حوسبة أكثر.",
+      "تتيح تشغيل تطبيق واحد على جهاز كمبيوتر واحد."
+    ],
+    "answer": "B- It allows multiple applications to run on a single computer.",
+    "source": "IMG_1906.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q17",
+    "stem": "Which of the following is not a service account best practice?",
+    "stemAr": "أيٌّ مما يلي لا يُعد من أفضل ممارسات حسابات الخدمات؟",
+    "options": [
+      "D- Monitor service account access based on documented privileges.",
+      "C- Limit access rights to only those absolutely necessary for the service’s role.",
+      "B- Restrict services by creating only local accounts on the systems instead of domain accounts.",
+      "A- Configure a service account for each key application."
+    ],
+    "optionsAr": [
+      "راقب الوصول إلى حساب الخدمة بحسب الصلاحيات الموثقة.",
+      "اقصر صلاحيات الوصول على ما تحتاجه الخدمة لدورها فقط.",
+      "قيّد الخدمات بإنشاء حسابات محلية فقط على الأنظمة بدلًا من حسابات النطاق.",
+      "أنشئ حساب خدمة لكل تطبيق أساسي."
+    ],
+    "answer": "B- Restrict services by creating only local accounts on the systems instead of domain accounts.",
+    "source": "IMG_1907.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q18",
+    "stem": "Which of the following allows you to scale resources up and down dynamically as required for a given application?",
+    "stemAr": "أيٌّ مما يلي يتيح زيادة الموارد أو خفضها ديناميكيًا حسب حاجة تطبيق معيّن؟",
+    "options": [
+      "D- VLAN",
+      "C- Elasticity",
+      "A- Subnetting",
+      "B- Resource pooling"
+    ],
+    "optionsAr": [
+      "الشبكة المحلية الافتراضية (VLAN)",
+      "المرونة",
+      "تقسيم الشبكات الفرعية",
+      "تجميع الموارد"
+    ],
+    "answer": "C- Elasticity",
+    "source": "IMG_1908.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q19",
+    "stem": "Which of the following data centers offers the same concepts as a physical data center with the benefits of cloud computing?",
+    "stemAr": "أي نوع من مراكز البيانات يقدم مفاهيم مركز البيانات الفعلي نفسها مع مزايا الحوسبة السحابية؟",
+    "options": [
+      "B- Public data center",
+      "C- Hybrid data center",
+      "A- Private data center",
+      "D- Virtual data center"
+    ],
+    "optionsAr": [
+      "مركز بيانات عام",
+      "مركز بيانات هجين",
+      "مركز بيانات خاص",
+      "مركز بيانات افتراضي"
+    ],
+    "answer": "D- Virtual data center",
+    "source": "IMG_1909.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q20",
+    "stem": "Which of the following gives a cloud provider the ability to distribute resources on an as-needed basis to the cloud consumer and in turn helps to improve efficiency and reduce costs?",
+    "stemAr": "أيٌّ مما يلي يمنح مزود السحابة القدرة على توزيع الموارد للمستهلك حسب الحاجة، مما يحسن الكفاءة ويخفض التكاليف؟",
+    "options": [
+      "D- Network isolation",
+      "B- Shared resources",
+      "C- Infrastructure consolidation",
+      "A- Elasticity"
+    ],
+    "optionsAr": [
+      "عزل الشبكة",
+      "الموارد المشتركة",
+      "دمج البنية التحتية",
+      "المرونة"
+    ],
+    "answer": "B- Shared resources",
+    "source": "IMG_1910.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q21",
+    "stem": "Which of the following hypervisors would provide the best performance for a host machine?",
+    "stemAr": "أيٌّ من برامج مراقبة الأجهزة الافتراضية التالية يوفر أفضل أداء للجهاز المضيف؟",
+    "options": [
+      "B- Type 2",
+      "C- Open source",
+      "D- Proprietary",
+      "A- Type 1"
+    ],
+    "optionsAr": [
+      "النوع الثاني",
+      "مفتوح المصدر",
+      "مملوك تجاريًا",
+      "النوع الأول"
+    ],
+    "answer": "A- Type 1",
+    "source": "IMG_1912.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q22",
+    "stem": "Which of the following would be a requirement when planning the compute resources for a host computer?",
+    "stemAr": "أيٌّ مما يلي يُعد متطلبًا عند التخطيط لموارد الحوسبة لجهاز مضيف؟",
+    "options": [
+      "C- The host computer must be running a support operating system.",
+      "B- The host computer must have enough compute resources to support the virtual machine workload.",
+      "A- The host computer does not need to have enough compute resources to support the virtual machine workload.",
+      "D- The number of virtual machines running Microsoft Windows must be known."
+    ],
+    "optionsAr": [
+      "يجب أن يعمل الجهاز المضيف بنظام تشغيل داعم.",
+      "يجب أن تتوفر في الجهاز المضيف موارد حوسبة كافية لدعم حمل عمل الجهاز الافتراضي.",
+      "لا يحتاج الجهاز المضيف إلى موارد حوسبة كافية لدعم حمل عمل الجهاز الافتراضي.",
+      "يجب معرفة عدد الأجهزة الافتراضية التي تشغل Microsoft Windows."
+    ],
+    "answer": "B- The host computer must have enough compute resources to support the virtual machine workload.",
+    "source": "IMG_1913.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q23",
+    "stem": "You are deploying two virtual servers. One of the virtual servers is a heavily used database server, and the other is a lightly used print server. What virtual CPU configuration would you recommend?",
+    "stemAr": "تنشر خادمين افتراضيين: أحدهما خادم قاعدة بيانات كثير الاستخدام، والآخر خادم طباعة قليل الاستخدام. ما تكوين وحدات المعالجة الافتراضية الذي توصي به؟",
+    "options": [
+      "B- Two virtual CPUs for the database server and two virtual CPUs for the print server",
+      "D- Three virtual CPUs for the print server and two virtual CPUs for the database server",
+      "A- One virtual CPU for the database server and two virtual CPUs for the print server",
+      "C- Two virtual CPUs for the database server and one virtual CPU for the print server"
+    ],
+    "optionsAr": [
+      "وحدتا CPU افتراضيتان لخادم قاعدة البيانات ووحدتان لخادم الطباعة.",
+      "ثلاث وحدات CPU افتراضية لخادم الطباعة ووحدتان لخادم قاعدة البيانات.",
+      "وحدة CPU افتراضية واحدة لخادم قاعدة البيانات ووحدتان لخادم الطباعة.",
+      "وحدتا CPU افتراضيتان لخادم قاعدة البيانات ووحدة واحدة لخادم الطباعة."
+    ],
+    "answer": "C- Two virtual CPUs for the database server and one virtual CPU for the print server",
+    "source": "IMG_1914.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q24",
+    "stem": "What type of hypervisor is provided to an enterprise to use without cost?",
+    "stemAr": "ما نوع برنامج مراقبة الأجهزة الافتراضية الذي يُتاح للمؤسسة لاستخدامه دون تكلفة؟",
+    "options": [
+      "B- Open source",
+      "D- Type 2",
+      "C- Type 1",
+      "A- Proprietary"
+    ],
+    "optionsAr": [
+      "مفتوح المصدر",
+      "النوع الثاني",
+      "النوع الأول",
+      "مملوك تجاريًا"
+    ],
+    "answer": "B- Open source",
+    "source": "IMG_1915.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q25",
+    "stem": "You would like to deploy a new task management system to your cloud. The vendor offers a virtual machine that has its software already installed and configured on it. What should you look for in the cloud portal to deploy this?",
+    "stemAr": "تريد نشر نظام جديد لإدارة المهام على السحابة، ويقدم المورد جهازًا افتراضيًا مثبتًا عليه البرنامج ومهيأً مسبقًا. ما الذي تبحث عنه في بوابة السحابة لنشره؟",
+    "options": [
+      "B- Solution template",
+      "D- Software download link",
+      "C- VDI image",
+      "A- Custom image"
+    ],
+    "optionsAr": [
+      "قالب حل",
+      "رابط تنزيل البرنامج",
+      "صورة بنية سطح مكتب افتراضي (VDI)",
+      "صورة مخصصة"
+    ],
+    "answer": "B- Solution template",
+    "source": "IMG_1916.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q26",
+    "stem": "Which of the following hypervisors runs on a bare-metal system?",
+    "stemAr": "أيٌّ من برامج مراقبة الأجهزة الافتراضية التالية يعمل مباشرة على العتاد؟",
+    "options": [
+      "D- Type 2",
+      "B- Proprietary",
+      "C- Type 1",
+      "A- Open source"
+    ],
+    "optionsAr": [
+      "النوع الثاني",
+      "مملوك تجاريًا",
+      "النوع الأول",
+      "مفتوح المصدر"
+    ],
+    "answer": "C- Type 1",
+    "source": "IMG_1917.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q27",
+    "stem": "An administrator is testing a variety of operating systems while performing other functions like surfing the Internet and word processing. What type of hypervisor is the admin most likely using?",
+    "stemAr": "يختبر مسؤول عدة أنظمة تشغيل بالتزامن مع تصفح الإنترنت واستخدام معالج النصوص. ما نوع برنامج مراقبة الأجهزة الافتراضية الذي يستخدمه غالبًا؟",
+    "options": [
+      "D- Open source",
+      "C- Type 2",
+      "B- Enterprise hypervisor",
+      "A- Type 1"
+    ],
+    "optionsAr": [
+      "مفتوح المصدر",
+      "النوع الثاني",
+      "برنامج مراقبة مؤسسي",
+      "النوع الأول"
+    ],
+    "answer": "C- Type 2",
+    "source": "IMG_1918.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q28",
+    "stem": "Which of the following virtualization technologies groups multiple network storage devices into a single storage unit that can be managed from a central console and used by a virtual machine or host computer?",
+    "stemAr": "أي تقنية افتراضية تجمع عدة أجهزة تخزين شبكية في وحدة تخزين واحدة تُدار من لوحة مركزية وتستخدمها آلة افتراضية أو جهاز مضيف؟",
+    "options": [
+      "C- Virtual NIC",
+      "D- Storage virtualization",
+      "A- Virtual switch",
+      "B- Virtual HBA"
+    ],
+    "optionsAr": [
+      "بطاقة شبكة افتراضية",
+      "افتراضية التخزين",
+      "مبدّل افتراضي",
+      "محوّل ناقل مضيف افتراضي"
+    ],
+    "answer": "D- Storage virtualization",
+    "source": "IMG_1919.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q29",
+    "stem": "Which type of memory allows a virtual machine to start with a smaller amount of memory and increase it based on the workload of the virtual machine?",
+    "stemAr": "أي نوع من الذاكرة يسمح للجهاز الافتراضي بالبدء بذاكرة أقل ثم زيادتها وفق حمل عمله؟",
+    "options": [
+      "B- Static memory",
+      "A- Startup RAM",
+      "D- Dynamic memory",
+      "C- Virtual memory"
+    ],
+    "optionsAr": [
+      "ذاكرة ثابتة",
+      "ذاكرة بدء التشغيل",
+      "ذاكرة ديناميكية",
+      "ذاكرة افتراضية"
+    ],
+    "answer": "D- Dynamic memory",
+    "source": "IMG_1920.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q30",
+    "stem": "You are evaluating which technology is best suited for virtualizing a server operating system for personal use on a desktop computer. Which of the following technologies would you recommend?",
+    "stemAr": "تقيّم التقنية الأنسب لافتراضية نظام تشغيل خادم للاستخدام الشخصي على حاسوب مكتبي. أي تقنية توصي بها؟",
+    "options": [
+      "C- SAN",
+      "A- Type 1",
+      "B- Type 2",
+      "D- RAID 6"
+    ],
+    "optionsAr": [
+      "شبكة منطقة التخزين (SAN)",
+      "النوع الأول",
+      "النوع الثاني",
+      "RAID 6"
+    ],
+    "answer": "B- Type 2",
+    "source": "IMG_1921.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q31",
+    "stem": "Which statement would identify the primary difference between NAS and DAS?",
+    "stemAr": "ما العبارة التي تحدد الفرق الأساسي بين NAS وDAS؟",
+    "options": [
+      "B- DAS provides fault tolerance.",
+      "A- NAS cannot be shared and accessed by multiple computers.",
+      "D- NAS uses an HBA and DAS does not.",
+      "C- DAS does not connect to networked storage devices."
+    ],
+    "optionsAr": [
+      "يوفر DAS تحمّلًا للأعطال.",
+      "لا يمكن مشاركة NAS والوصول إليه من عدة حواسيب.",
+      "يستخدم NAS محول HBA بينما لا يستخدمه DAS.",
+      "لا يتصل DAS بأجهزة التخزين الشبكية."
+    ],
+    "answer": "C- DAS does not connect to networked storage devices.",
+    "source": "IMG_1922.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q32",
+    "stem": "You have been given a drive space requirement of 2TB for a production file server. Which type of disk would you recommend for this project if cost is a primary concern?",
+    "stemAr": "لديك متطلب مساحة تخزين قدره 2 تيرابايت لخادم ملفات إنتاجي. أي نوع قرص توصي به إذا كانت التكلفة هي الأولوية؟",
+    "options": [
+      "A- SSD",
+      "B- Tape",
+      "C- HDD",
+      "D- VLAN"
+    ],
+    "optionsAr": [
+      "قرص SSD",
+      "شريط تخزين",
+      "قرص HDD",
+      "شبكة VLAN"
+    ],
+    "answer": "C- HDD",
+    "source": "IMG_1923.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q33",
+    "stem": "Which type of storage system is directly attached to a computer and does not use a storage network between the computer and the storage system?",
+    "stemAr": "أي نوع من أنظمة التخزين يتصل مباشرة بالحاسوب ولا يستخدم شبكة تخزين بينهما؟",
+    "options": [
+      "D- Network share",
+      "A- NAS",
+      "B- SAN",
+      "C- DAS"
+    ],
+    "optionsAr": [
+      "مشاركة عبر الشبكة",
+      "تخزين متصل بالشبكة NAS",
+      "شبكة منطقة التخزين SAN",
+      "تخزين متصل مباشرة DAS"
+    ],
+    "answer": "C- DAS",
+    "source": "IMG_1924.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q34",
+    "stem": "Which of the following characteristics describe a network attached storage (NAS) deployment?",
+    "stemAr": "أي من الخصائص التالية تصف نشر التخزين المتصل بالشبكة (NAS)؟",
+    "options": [
+      "B- Requires specialized skill sets for administrators to support.",
+      "C- Delivers the best performance of any networked storage technologies",
+      "A- Requires expensive equipment to support",
+      "D- Provides great value by utilizing an existing network infrastructure"
+    ],
+    "optionsAr": [
+      "يتطلب مهارات متخصصة من المسؤولين لدعمه.",
+      "يقدم أفضل أداء بين تقنيات التخزين الشبكي.",
+      "يتطلب معدات باهظة لدعمه.",
+      "يوفر قيمة جيدة باستخدام بنية الشبكة الحالية."
+    ],
+    "answer": "D- Provides great value by utilizing an existing network infrastructure",
+    "source": "IMG_1925.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q35",
+    "stem": "What RAID level would be used for a database file that requires minimum write requests to the database, a large amount of read requests to the database, and fault tolerance for the database?",
+    "stemAr": "ما مستوى RAID المناسب لملف قاعدة بيانات يحتاج أقل عدد من عمليات الكتابة، وعددًا كبيرًا من عمليات القراءة، مع تحمّل الأعطال؟",
+    "options": [
+      "A- RAID 10",
+      "B- RAID 1",
+      "D- RAID 0",
+      "C- RAID 5"
+    ],
+    "optionsAr": [
+      "RAID 10",
+      "RAID 1",
+      "RAID 0",
+      "RAID 5"
+    ],
+    "answer": "C- RAID 5",
+    "source": "IMG_1926.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q36",
+    "stem": "Which type of storage device has no moving parts?",
+    "stemAr": "أي نوع من أجهزة التخزين لا يحتوي على أجزاء متحركة؟",
+    "options": [
+      "D- SCSI",
+      "A- HDD",
+      "C- Tape",
+      "B- SSD"
+    ],
+    "optionsAr": [
+      "واجهة SCSI",
+      "قرص HDD",
+      "شريط تخزين",
+      "قرص SSD"
+    ],
+    "answer": "B- SSD",
+    "source": "IMG_1927.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q37",
+    "stem": "Which of the following storage device interface types is the most difficult to configure?",
+    "stemAr": "أي من أنواع واجهات أجهزة التخزين التالية هو الأصعب في الإعداد؟",
+    "options": [
+      "B- SAS",
+      "D- SCSI",
+      "C- SATA",
+      "A- IDE"
+    ],
+    "optionsAr": [
+      "SAS",
+      "SCSI",
+      "SATA",
+      "IDE"
+    ],
+    "answer": "D- SCSI",
+    "source": "IMG_1928.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q38",
+    "stem": "If price is not a factor, which type of storage device interface would you recommend for connecting to a corporate SAN?",
+    "stemAr": "إذا لم تكن التكلفة عاملًا، فأي واجهة جهاز تخزين توصي بها للاتصال بشبكة SAN مؤسسية؟",
+    "options": [
+      "A- IDE",
+      "C- SATA",
+      "B- SCSI",
+      "D- FC"
+    ],
+    "optionsAr": [
+      "IDE",
+      "SATA",
+      "SCSI",
+      "قناة الألياف FC"
+    ],
+    "answer": "D- FC",
+    "source": "IMG_1929.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q39",
+    "stem": "Which of the following statements can be considered a benefit of using RAID for storage solutions?",
+    "stemAr": "أي عبارة مما يلي تُعد فائدة لاستخدام RAID في حلول التخزين؟",
+    "options": [
+      "A- It is more expensive than other storage solutions that do not include RAID.",
+      "D- It is complex to set up and maintain.",
+      "B- It provides degraded performance, scalability, and reliability.",
+      "C- It provides superior performance, improved resiliency, and lower costs."
+    ],
+    "optionsAr": [
+      "تكلفته أعلى من حلول التخزين الأخرى التي لا تستخدم RAID.",
+      "إعداده وصيانته معقدان.",
+      "يقدم أداءً وقابلية توسع وموثوقية أقل.",
+      "يقدم أداءً أفضل ومرونة أعلى وتكاليف أقل."
+    ],
+    "answer": "C- It provides superior performance, improved resiliency, and lower costs.",
+    "source": "IMG_1930.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q40",
+    "stem": "Which type of storage device would be used primarily for off-site storage and archiving?",
+    "stemAr": "أي نوع من أجهزة التخزين يُستخدم أساسًا للتخزين خارج الموقع والأرشفة؟",
+    "options": [
+      "A- HDD",
+      "D- SCSI",
+      "B- SSD",
+      "C- Tape"
+    ],
+    "optionsAr": [
+      "قرص HDD",
+      "واجهة SCSI",
+      "قرص SSD",
+      "شريط تخزين"
+    ],
+    "answer": "C- Tape",
+    "source": "IMG_1931.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q41",
+    "stem": "Which process allows a router to modify packets so that multiple devices can share a single public IP address?",
+    "stemAr": "ما العملية التي تتيح للموجّه تعديل الحزم بحيث تشترك عدة أجهزة في عنوان IP عام واحد؟",
+    "options": [
+      "D. Subnetting",
+      "C. VLAN",
+      "B. DNS",
+      "A. NAT"
+    ],
+    "optionsAr": [
+      "تقسيم الشبكة إلى شبكات فرعية",
+      "شبكة محلية افتراضية (VLAN)",
+      "نظام أسماء النطاقات (DNS)",
+      "ترجمة عناوين الشبكة (NAT)"
+    ],
+    "answer": "A. NAT",
+    "source": "IMG_1932.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q42",
+    "stem": "Which of the following IP addresses is in a private IP range?",
+    "stemAr": "أي عنوان IP مما يلي يقع ضمن نطاق عناوين IP الخاصة؟",
+    "options": [
+      "B. 10.10.10.10",
+      "C. 72.64.53.89",
+      "D. 173.194.96.3",
+      "A. 12.152.36.9"
+    ],
+    "optionsAr": [
+      "10.10.10.10",
+      "72.64.53.89",
+      "173.194.96.3",
+      "12.152.36.9"
+    ],
+    "answer": "B. 10.10.10.10",
+    "source": "IMG_1933.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q43",
+    "stem": "Which of the following technologies allows you to logically segment a LAN into different broadcast domains?",
+    "stemAr": "أي تقنية مما يلي تتيح تقسيم الشبكة المحلية منطقيًا إلى نطاقات بث مختلفة؟",
+    "options": [
+      "A. MAN",
+      "B. WAN",
+      "D. SAN",
+      "C. VLAN"
+    ],
+    "optionsAr": [
+      "شبكة منطقة حضرية (MAN)",
+      "شبكة واسعة (WAN)",
+      "شبكة منطقة تخزين (SAN)",
+      "شبكة محلية افتراضية (VLAN)"
+    ],
+    "answer": "C. VLAN",
+    "source": "IMG_1934.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q44",
+    "stem": "You administer a website that receives thousands of hits per second. You notice the web server hosting the website is operating at close to capacity. What solution would you recommend to improve the performance of the website?",
+    "stemAr": "تدير موقعًا يستقبل آلاف الزيارات في الثانية، ولاحظت أن خادم الويب يعمل قرب أقصى سعته. ما الحل الذي توصي به لتحسين أداء الموقع؟",
+    "options": [
+      "A. Caching",
+      "C. Compression",
+      "B. Network load balancing",
+      "D. Network bandwidth"
+    ],
+    "optionsAr": [
+      "التخزين المؤقت",
+      "ضغط البيانات",
+      "موازنة أحمال الشبكة",
+      "عرض نطاق الشبكة"
+    ],
+    "answer": "B. Network load balancing",
+    "source": "IMG_1935.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q45",
+    "stem": "Which protocol is responsible for transferring e-mail messages from one mail server to another over the Internet?",
+    "stemAr": "أي بروتوكول مسؤول عن نقل رسائل البريد الإلكتروني من خادم بريد إلى آخر عبر الإنترنت؟",
+    "options": [
+      "B. HTTPS",
+      "C. FTP",
+      "A. DNS",
+      "D. SMTP"
+    ],
+    "optionsAr": [
+      "HTTPS",
+      "FTP",
+      "DNS",
+      "SMTP"
+    ],
+    "answer": "D. SMTP",
+    "source": "IMG_1936.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q46",
+    "stem": "Which of the following terms defines the amount of data that can be sent across a network at a given time?",
+    "stemAr": "أي مصطلح مما يلي يعرّف كمية البيانات التي يمكن إرسالها عبر الشبكة في وقت محدد؟",
+    "options": [
+      "D. Network load balancing",
+      "A. Network latency",
+      "C. Compression",
+      "B. Bandwidth"
+    ],
+    "optionsAr": [
+      "موازنة أحمال الشبكة",
+      "زمن استجابة الشبكة",
+      "ضغط البيانات",
+      "عرض النطاق الترددي"
+    ],
+    "answer": "B. Bandwidth",
+    "source": "IMG_1937.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q47",
+    "stem": "You are reviewing a cloud service contract to determine if it is the right fit. Which section would you review to determine the maximum amount of downtime allotted in the contract?",
+    "stemAr": "تراجع عقد خدمة سحابية لتحديد مدى ملاءمته. أي قسم تراجعه لمعرفة الحد الأقصى للتوقف المسموح به في العقد؟",
+    "options": [
+      "C. SLA",
+      "A. Data privacy and security provisions",
+      "B. Indemnification",
+      "D. Force majeure"
+    ],
+    "optionsAr": [
+      "اتفاقية مستوى الخدمة (SLA)",
+      "بنود خصوصية البيانات وأمنها",
+      "التعويض",
+      "القوة القاهرة"
+    ],
+    "answer": "C. SLA",
+    "source": "IMG_1938.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q48",
+    "stem": "Which of the following causes network performance to deteriorate and delays network response time?",
+    "stemAr": "أي مما يلي يسبب تدهور أداء الشبكة ويؤخر زمن استجابتها؟",
+    "options": [
+      "C. Network bandwidth",
+      "B. Caching",
+      "A. Network latency",
+      "D. High CPU and memory usage"
+    ],
+    "optionsAr": [
+      "عرض نطاق الشبكة",
+      "التخزين المؤقت",
+      "زمن استجابة الشبكة",
+      "ارتفاع استخدام المعالج والذاكرة"
+    ],
+    "answer": "A. Network latency",
+    "source": "IMG_1939.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q49",
+    "stem": "In a network environment ______ is responsible for assigning IP addresses to computers and ______ is responsible for resolving those IP addresses to names.",
+    "stemAr": "في بيئة الشبكة، ______ مسؤول عن تعيين عناوين IP للحواسيب، و______ مسؤول عن تحويل عناوين IP إلى أسماء.",
+    "options": [
+      "A. DNS, DHCP",
+      "B. DHCP, DNS",
+      "D. DHCP, SMTP",
+      "C. HTTP, DNS"
+    ],
+    "optionsAr": [
+      "DNS ثم DHCP",
+      "DHCP ثم DNS",
+      "DHCP ثم SMTP",
+      "HTTP ثم DNS"
+    ],
+    "answer": "B. DHCP, DNS",
+    "source": "IMG_1940.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q50",
+    "stem": "Which of the following protocols and ports is used to secure communication over the Internet?",
+    "stemAr": "أي بروتوكول ومنفذ مما يلي يُستخدم لتأمين الاتصال عبر الإنترنت؟",
+    "options": [
+      "A. HTTP over port 80",
+      "C. FTP over port 21",
+      "D. HTTPS over port 443",
+      "B. SMTP over port 25"
+    ],
+    "optionsAr": [
+      "HTTP عبر المنفذ 80",
+      "FTP عبر المنفذ 21",
+      "HTTPS عبر المنفذ 443",
+      "SMTP عبر المنفذ 25"
+    ],
+    "answer": "D. HTTPS over port 443",
+    "source": "IMG_1941.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q51",
+    "stem": "Which of the following alerting methods can be configured to send an e-mail when a certain alert is triggered?",
+    "stemAr": "أي من طرق التنبيه التالية يمكن إعدادها لإرسال بريد إلكتروني عند تفعيل تنبيه معين؟",
+    "options": [
+      "D- Syslog",
+      "C- SNMP",
+      "A- SMTP",
+      "B- SMS"
+    ],
+    "optionsAr": [
+      "سجل النظام (Syslog)",
+      "بروتوكول إدارة الشبكات (SNMP)",
+      "بروتوكول نقل البريد البسيط (SMTP)",
+      "رسالة نصية (SMS)"
+    ],
+    "answer": "A- SMTP",
+    "source": "IMG_1942.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q52",
+    "stem": "Which of the following defines the rule sets by which users and administrators must abide?",
+    "stemAr": "أي مما يلي يحدد مجموعات القواعد التي يجب على المستخدمين والمسؤولين الالتزام بها؟",
+    "options": [
+      "A- Procedures",
+      "C- Policies",
+      "B- Change management",
+      "D- Trending"
+    ],
+    "optionsAr": [
+      "الإجراءات",
+      "السياسات",
+      "إدارة التغيير",
+      "الاتجاهات"
+    ],
+    "answer": "C- Policies",
+    "source": "IMG_1943.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q53",
+    "stem": "Which device would be used to identify potentially malicious activity on a network?",
+    "stemAr": "أي جهاز يُستخدم للتعرّف على الأنشطة التي قد تكون خبيثة على الشبكة؟",
+    "options": [
+      "B- DLP",
+      "A- IAM",
+      "D- IDS/IPS",
+      "C- WAF"
+    ],
+    "optionsAr": [
+      "منع فقدان البيانات (DLP)",
+      "إدارة الهوية والوصول (IAM)",
+      "نظام كشف/منع التسلل (IDS/IPS)",
+      "جدار حماية تطبيقات الويب (WAF)"
+    ],
+    "answer": "D- IDS/IPS",
+    "source": "IMG_1944.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q54",
+    "stem": "Which best practice configures host computers so that they are not vulnerable to attack?",
+    "stemAr": "أي ممارسة مثلى تهيئ أجهزة المضيف بحيث لا تكون عرضة للهجمات؟",
+    "options": [
+      "B- Penetration test",
+      "D- PKI",
+      "A- Vulnerability assessment",
+      "C- Hardening"
+    ],
+    "optionsAr": [
+      "اختبار الاختراق",
+      "البنية التحتية للمفاتيح العامة (PKI)",
+      "تقييم الثغرات",
+      "تقوية الأنظمة (Hardening)"
+    ],
+    "answer": "C- Hardening",
+    "source": "IMG_1945.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q55",
+    "stem": "Which landscape is used for testing small changes made to code immediately after development?",
+    "stemAr": "أي بيئة تُستخدم لاختبار التغييرات الصغيرة على الشفرة مباشرة بعد تطويرها؟",
+    "options": [
+      "A- Development",
+      "B- Quality assurance",
+      "C- Testing",
+      "D- Production"
+    ],
+    "optionsAr": [
+      "بيئة التطوير",
+      "ضمان الجودة",
+      "الاختبار",
+      "الإنتاج"
+    ],
+    "answer": "A- Development",
+    "source": "IMG_1946.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q56",
+    "stem": "When should maintenance windows be scheduled?",
+    "stemAr": "متى ينبغي جدولة فترات الصيانة؟",
+    "options": [
+      "A- In the morning",
+      "D- When they will least affect customers",
+      "B- In the evening",
+      "C- On weekends"
+    ],
+    "optionsAr": [
+      "في الصباح",
+      "في الوقت الذي يكون فيه تأثيرها على العملاء أقل ما يمكن",
+      "في المساء",
+      "في عطلة نهاية الأسبوع"
+    ],
+    "answer": "D- When they will least affect customers",
+    "source": "IMG_1947.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q57",
+    "stem": "You are invited to join an IT meeting where the merits and pitfalls of cloud computing are being debated. Your manager conveys her concerns about data confidentiality for cloud storage. What can be done to secure data stored in the cloud?",
+    "stemAr": "دُعيت إلى اجتماع لتقنية المعلومات يناقش مزايا الحوسبة السحابية ومخاطرها، وأبدت مديرتك قلقها بشأن سرية البيانات المخزنة سحابيًا. ما الإجراء الذي يحمي البيانات؟",
+    "options": [
+      "A- Encrypt the data.",
+      "B- Digitally sign the data.",
+      "D- Change default passwords.",
+      "C- Use a stream cipher."
+    ],
+    "optionsAr": [
+      "تشفير البيانات.",
+      "توقيع البيانات رقميًا.",
+      "تغيير كلمات المرور الافتراضية.",
+      "استخدام تشفير تدفقي."
+    ],
+    "answer": "A- Encrypt the data.",
+    "source": "IMG_1948.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q58",
+    "stem": "Capacity management has responsibility for ensuring that the capacity of the IT service is optimally matched to what?",
+    "stemAr": "تقع على عاتق إدارة السعة مسؤولية ضمان توافق سعة خدمة تقنية المعلومات على النحو الأمثل مع ماذا؟",
+    "options": [
+      "D- Availability",
+      "C- Procedures",
+      "B- Future trends",
+      "A- Demand"
+    ],
+    "optionsAr": [
+      "التوافر",
+      "الإجراءات",
+      "الاتجاهات المستقبلية",
+      "الطلب"
+    ],
+    "answer": "A- Demand",
+    "source": "IMG_1949.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q59",
+    "stem": "Which device would be used in front of a cloud application to prevent web application attacks such as cross-site scripting (XSS) and SQL injection?",
+    "stemAr": "أي جهاز يوضع أمام تطبيق سحابي لمنع هجمات تطبيقات الويب مثل البرمجة عبر المواقع (XSS) وحقن SQL؟",
+    "options": [
+      "B- DLP",
+      "C- WAF",
+      "A- IAM",
+      "D- IDS/IPS"
+    ],
+    "optionsAr": [
+      "منع فقدان البيانات (DLP)",
+      "جدار حماية تطبيقات الويب (WAF)",
+      "إدارة الهوية والوصول (IAM)",
+      "نظام كشف/منع التسلل (IDS/IPS)"
+    ],
+    "answer": "C- WAF",
+    "source": "IMG_1950.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q60",
+    "stem": "Which service does a firewall use to segment traffic into different zones?",
+    "stemAr": "أي خدمة يستخدمها جدار الحماية لتقسيم حركة المرور إلى مناطق مختلفة؟",
+    "options": [
+      "D- NAT/PAT",
+      "B- ACL",
+      "A- DMZ",
+      "C- Port/service"
+    ],
+    "optionsAr": [
+      "ترجمة عناوين الشبكة/المنافذ (NAT/PAT)",
+      "قائمة التحكم بالوصول (ACL)",
+      "منطقة منزوعة السلاح (DMZ)",
+      "المنفذ/الخدمة"
+    ],
+    "answer": "A- DMZ",
+    "source": "IMG_1951.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q61",
+    "stem": "Which of the following data centers offers the same concepts as a physical data center with the benefits of cloud computing?",
+    "stemAr": "أي نوع من مراكز البيانات يقدم مفاهيم مركز البيانات الفعلي مع مزايا الحوسبة السحابية؟",
+    "options": [
+      "B- Public data center",
+      "C- Hybrid data center",
+      "A- Private data center",
+      "D- Virtual data center"
+    ],
+    "optionsAr": [
+      "مركز بيانات عام",
+      "مركز بيانات هجين",
+      "مركز بيانات خاص",
+      "مركز بيانات افتراضي"
+    ],
+    "answer": "D- Virtual data center",
+    "source": "IMG_1963.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q62",
+    "stem": "You are deploying a container to a QA platform so that multiple testers can begin evaluating the application. What would you use to enable certain functions within the application for each test group?",
+    "stemAr": "تنشر حاوية على منصة ضمان الجودة ليتمكن عدة مختبرين من تقييم التطبيق. ما الذي تستخدمه لتمكين وظائف معينة داخل التطبيق لكل مجموعة اختبار؟",
+    "options": [
+      "A- Configuration settings",
+      "C- Deployment scripts",
+      "B- Secrets",
+      "D- Environment variables"
+    ],
+    "optionsAr": [
+      "إعدادات التهيئة",
+      "برامج نصية للنشر",
+      "الأسرار",
+      "متغيرات البيئة"
+    ],
+    "answer": "D- Environment variables",
+    "source": "IMG_1964.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q63",
+    "stem": "A company wants to deploy a private cloud but does not want to invest in the infrastructure associated with a private cloud. Which solution should they consider?",
+    "stemAr": "تريد شركة نشر سحابة خاصة دون الاستثمار في البنية التحتية المرتبطة بها. ما الحل الذي ينبغي أن تفكر فيه؟",
+    "options": [
+      "C- Community cloud",
+      "D- On-premises hosting",
+      "A- Hybrid cloud",
+      "B- Cloud within a cloud"
+    ],
+    "optionsAr": [
+      "سحابة مجتمعية",
+      "استضافة داخل مقر الشركة",
+      "سحابة هجينة",
+      "سحابة داخل سحابة"
+    ],
+    "answer": "B- Cloud within a cloud",
+    "source": "IMG_1965.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q64",
+    "stem": "Given the shared responsibility model, under which of the following service models would the CSP only be responsible for the directory infrastructure?",
+    "stemAr": "وفق نموذج المسؤولية المشتركة، في أي نموذج خدمة يكون مزود الخدمة السحابية (CSP) مسؤولًا فقط عن البنية التحتية للمركز؟",
+    "options": [
+      "D- All of the above",
+      "A- SaaS",
+      "B- PaaS",
+      "C- IaaS"
+    ],
+    "optionsAr": [
+      "كل ما سبق",
+      "البرمجيات كخدمة (SaaS)",
+      "المنصة كخدمة (PaaS)",
+      "البنية التحتية كخدمة (IaaS)"
+    ],
+    "answer": "C- IaaS",
+    "source": "IMG_1966.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q65",
+    "stem": "When should maintenance windows be scheduled?",
+    "stemAr": "متى ينبغي جدولة نوافذ الصيانة؟",
+    "options": [
+      "A- In the morning",
+      "D- When they will least affect customers",
+      "B- In the evening",
+      "C- On weekends"
+    ],
+    "optionsAr": [
+      "في الصباح",
+      "في وقت يكون تأثيرها على العملاء أقل ما يمكن",
+      "في المساء",
+      "في عطلة نهاية الأسبوع"
+    ],
+    "answer": "D- When they will least affect customers",
+    "source": "IMG_1967.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q66",
+    "stem": "Which of these options is not a valid mechanism for improving disk performance?",
+    "stemAr": "أي من الخيارات التالية ليس وسيلة صالحة لتحسين أداء الأقراص؟",
+    "options": [
+      "C- Decreasing disk quotas",
+      "D- Employing a different configuration for the RAID array",
+      "A- Replacing rotational media with solid state media",
+      "B- Replacing rotational media with higher-speed rotational media"
+    ],
+    "optionsAr": [
+      "تقليل حصص الأقراص",
+      "استخدام إعداد مختلف لمصفوفة RAID",
+      "استبدال الأقراص الدوارة بأقراص الحالة الصلبة",
+      "استبدال الأقراص الدوارة بأقراص دوارة أعلى سرعة"
+    ],
+    "answer": "C- Decreasing disk quotas",
+    "source": "IMG_1968.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q67",
+    "stem": "Capacity management has responsibility for ensuring that the capacity of the IT service is optimally matched to what?",
+    "stemAr": "تتحمل إدارة السعة مسؤولية ضمان توافق سعة خدمة تقنية المعلومات على النحو الأمثل مع ماذا؟",
+    "options": [
+      "D- Availability",
+      "A- Demand",
+      "B- Future trends",
+      "C- Procedures"
+    ],
+    "optionsAr": [
+      "التوافر",
+      "الطلب",
+      "الاتجاهات المستقبلية",
+      "الإجراءات"
+    ],
+    "answer": "A- Demand",
+    "source": "IMG_1969.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q68",
+    "stem": "Which provisioning model would you use if data is added quickly and often? The solution must ensure consistent performance.",
+    "stemAr": "ما نموذج التخصيص الذي تستخدمه إذا كانت البيانات تُضاف بسرعة وبشكل متكرر، مع ضرورة ضمان أداء ثابت؟",
+    "options": [
+      "B- Thick provisioning",
+      "A- Thin provisioning",
+      "D- Encryption",
+      "C- Overprovisioning"
+    ],
+    "optionsAr": [
+      "التخصيص السميك",
+      "التخصيص الرقيق",
+      "التشفير",
+      "التخصيص الزائد"
+    ],
+    "answer": "B- Thick provisioning",
+    "source": "IMG_1970.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q69",
+    "stem": "Which configuration test measures the amount of time between a networked device’s request for data and the network’s response?",
+    "stemAr": "أي اختبار إعدادات يقيس الزمن بين طلب جهاز متصل بالشبكة للبيانات واستجابة الشبكة؟",
+    "options": [
+      "D- Load balancing",
+      "B- Network latency",
+      "A- Network bandwidth",
+      "C- Application availability"
+    ],
+    "optionsAr": [
+      "موازنة الأحمال",
+      "زمن استجابة الشبكة",
+      "عرض نطاق الشبكة",
+      "توافر التطبيق"
+    ],
+    "answer": "B- Network latency",
+    "source": "IMG_1971.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q70",
+    "stem": "In a scenario where an entity exceeds its defined quota but is granted access to the resources anyway, what must be in place?",
+    "stemAr": "إذا تجاوز كيان الحصة المحددة له ومع ذلك سُمح له بالوصول إلى الموارد، فما الذي يجب أن يكون مطبقًا؟",
+    "options": [
+      "A- Penalty",
+      "D- Alerts",
+      "B- Hard quota",
+      "C- Soft quota"
+    ],
+    "optionsAr": [
+      "عقوبة",
+      "تنبيهات",
+      "حصة صارمة",
+      "حصة مرنة"
+    ],
+    "answer": "C- Soft quota",
+    "source": "IMG_1972.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q71",
+    "stem": "Which of the following is a scripting language?",
+    "stemAr": "أي مما يلي لغة برمجة نصية؟",
+    "options": [
+      "A- Cobol",
+      "D- PowerShell",
+      "B- C++",
+      "C- Java"
+    ],
+    "optionsAr": [
+      "كوبول",
+      "باورشل",
+      "سي بلس بلس",
+      "جافا"
+    ],
+    "answer": "D- PowerShell",
+    "source": "IMG_1973.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q72",
+    "stem": "You have been tasked with migrating a VM to a new host computer. Which migration process would be required?",
+    "stemAr": "كُلّفت بترحيل جهاز افتراضي إلى حاسوب مضيف جديد. ما عملية الترحيل المطلوبة؟",
+    "options": [
+      "C- P2P",
+      "B- V2P",
+      "D- P2V",
+      "A- V2V"
+    ],
+    "optionsAr": [
+      "من مادي إلى مادي (P2P)",
+      "من افتراضي إلى مادي (V2P)",
+      "من مادي إلى افتراضي (P2V)",
+      "من افتراضي إلى افتراضي (V2V)"
+    ],
+    "answer": "A- V2V",
+    "source": "IMG_1974.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q73",
+    "stem": "Your organization is planning on migrating its data center, and you as the administrator have been tasked with reducing the footprint of the new data center by virtualizing as many servers as possible. A physical server running a legacy application has been identified as a candidate for virtualization. Which method would you use to migrate the server to the new data center?",
+    "stemAr": "تخطط مؤسستك لنقل مركز بياناتها، وطُلب منك تقليل حجمه بتحويل أكبر عدد ممكن من الخوادم إلى خوادم افتراضية. حُدد خادم فعلي يشغّل تطبيقًا قديمًا كمرشح للتحويل. ما طريقة الترحيل المناسبة؟",
+    "options": [
+      "C- P2P",
+      "B- V2P",
+      "A- V2V",
+      "D- P2V"
+    ],
+    "optionsAr": [
+      "من مادي إلى مادي (P2P)",
+      "من افتراضي إلى مادي (V2P)",
+      "من افتراضي إلى افتراضي (V2V)",
+      "من مادي إلى افتراضي (P2V)"
+    ],
+    "answer": "D- P2V",
+    "source": "IMG_1975.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q74",
+    "stem": "An application was installed on a VM and is now having issues. The application provider has asked you to install the application on a physical server. Which migration process would you use to test the application on a physical server?",
+    "stemAr": "ثُبّت تطبيق على جهاز افتراضي وظهرت فيه مشكلات. طلب مزود التطبيق تثبيته على خادم فعلي. ما عملية الترحيل التي تستخدمها لاختباره على خادم فعلي؟",
+    "options": [
+      "C- P2P",
+      "D- P2V",
+      "B- V2P",
+      "A- V2V"
+    ],
+    "optionsAr": [
+      "من مادي إلى مادي (P2P)",
+      "من مادي إلى افتراضي (P2V)",
+      "من افتراضي إلى مادي (V2P)",
+      "من افتراضي إلى افتراضي (V2V)"
+    ],
+    "answer": "B- V2P",
+    "source": "IMG_1976.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q75",
+    "stem": "How does virtualization help to consolidate an organization’s infrastructure?",
+    "stemAr": "كيف تساعد المحاكاة الافتراضية على دمج البنية التحتية للمؤسسة؟",
+    "options": [
+      "C- It requires more operating system licenses.",
+      "A- It allows a single application to be run on a single computer.",
+      "D- It does not allow for infrastructure consolidation and actually requires more compute resources.",
+      "B- It allows multiple applications to run on a single computer."
+    ],
+    "optionsAr": [
+      "تتطلب مزيدًا من تراخيص أنظمة التشغيل.",
+      "تسمح بتشغيل تطبيق واحد على حاسوب واحد.",
+      "لا تسمح بدمج البنية التحتية وتتطلب موارد حوسبة أكثر.",
+      "تسمح بتشغيل عدة تطبيقات على حاسوب واحد."
+    ],
+    "answer": "B- It allows multiple applications to run on a single computer.",
+    "source": "IMG_1977.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q76",
+    "stem": "Which of the following is a benefit of remote hypervisor administration?",
+    "stemAr": "أي مما يلي فائدة من الإدارة عن بُعد لبرنامج مراقبة الأجهزة الافتراضية؟",
+    "options": [
+      "D- Remotely accessing a hypervisor host has no benefit",
+      "C- Not having access to a hypervisor host",
+      "A- Only being able to modify one hypervisor host at a time",
+      "B- Being able to remotely manage multiple hypervisor hosts from a single console"
+    ],
+    "optionsAr": [
+      "لا فائدة من الوصول عن بُعد إلى مضيف برنامج مراقبة الأجهزة الافتراضية.",
+      "عدم القدرة على الوصول إلى مضيف برنامج مراقبة الأجهزة الافتراضية.",
+      "إمكانية تعديل مضيف واحد فقط في كل مرة.",
+      "إمكانية إدارة عدة مضيفات عن بُعد من وحدة تحكم واحدة."
+    ],
+    "answer": "B- Being able to remotely manage multiple hypervisor hosts from a single console",
+    "source": "IMG_1978.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q77",
+    "stem": "Which of the following items is not included in a baseline?",
+    "stemAr": "أي عنصر مما يلي لا يتضمنه خط الأساس؟",
+    "options": [
+      "C- Availability",
+      "A- Performance",
+      "B- Vulnerabilities",
+      "D- Capacity"
+    ],
+    "optionsAr": [
+      "التوافر",
+      "الأداء",
+      "الثغرات الأمنية",
+      "السعة"
+    ],
+    "answer": "B- Vulnerabilities",
+    "source": "IMG_1979.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q78",
+    "stem": "Which of the following is not a benefit of standardization?",
+    "stemAr": "أي مما يلي ليس من فوائد التوحيد القياسي؟",
+    "options": [
+      "C- Uniform logging across systems",
+      "A- Consistent management",
+      "D- Flexible deployment scenarios",
+      "B- Better control of system access"
+    ],
+    "optionsAr": [
+      "توحيد التسجيل عبر الأنظمة",
+      "إدارة متسقة",
+      "سيناريوهات نشر مرنة",
+      "تحكم أفضل في الوصول إلى النظام"
+    ],
+    "answer": "D- Flexible deployment scenarios",
+    "source": "IMG_1980.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q79",
+    "stem": "Which landscape is used for testing small changes made to code immediately after development?",
+    "stemAr": "أي بيئة تُستخدم لاختبار التغييرات الصغيرة على الشيفرة مباشرة بعد تطويرها؟",
+    "options": [
+      "B- Quality assurance",
+      "C- Testing",
+      "D- Production",
+      "A- Development"
+    ],
+    "optionsAr": [
+      "ضمان الجودة",
+      "الاختبار",
+      "الإنتاج",
+      "التطوير"
+    ],
+    "answer": "A- Development",
+    "source": "IMG_1981.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q80",
+    "stem": "Which of the following gives a cloud provider the ability to distribute resources on an as-needed basis to the cloud consumer and in turn helps to improve efficiency and reduce costs?",
+    "stemAr": "أي مما يلي يمكّن مزود السحابة من توزيع الموارد على المستهلك حسب الحاجة، مما يحسن الكفاءة ويقلل التكاليف؟",
+    "options": [
+      "B- Shared resources",
+      "C- Infrastructure consolidation",
+      "A- Elasticity",
+      "D- Network isolation"
+    ],
+    "optionsAr": [
+      "الموارد المشتركة",
+      "دمج البنية التحتية",
+      "المرونة",
+      "عزل الشبكة"
+    ],
+    "answer": "B- Shared resources",
+    "source": "IMG_1982.jpeg",
+    "page": 1
+  },
+  {
+    "id": "img-q81",
+    "stem": "You need to verify the TCP/IP configuration settings of a network adapter on a VM running Microsoft Windows. Which of the following tools should you use?",
+    "stemAr": "تحتاج إلى التحقق من إعدادات TCP/IP لمحول شبكة على جهاز افتراضي يعمل بنظام Windows. أي أداة تستخدم؟",
+    "options": [
+      "D- Ipconfig",
+      "C- Tracert",
+      "B- ARP",
+      "A- Ping"
+    ],
+    "optionsAr": [
+      "Ipconfig",
+      "Tracert",
+      "ARP",
+      "Ping"
+    ],
+    "answer": "D- Ipconfig"
+  },
+  {
+    "id": "img-q82",
+    "stem": "Which storage type can take advantage of Universal Naming Convention addressable storage?",
+    "stemAr": "أي نوع من التخزين يستفيد من التخزين الذي يمكن الوصول إليه باستخدام UNC؟",
+    "options": [
+      "C- DAS",
+      "A- SAN",
+      "B- NAS",
+      "D- SATA"
+    ],
+    "optionsAr": [
+      "DAS",
+      "SAN",
+      "NAS",
+      "SATA"
+    ],
+    "answer": "B- NAS"
+  },
+  {
+    "id": "img-q83",
+    "stem": "You are reviewing a cloud service contract to determine if it is the right fit. You receive an alert that a virtual machine is down. The server does not respond to a ping. What tool should you use to troubleshoot the server if you are off-site?",
+    "stemAr": "تراجع عقد خدمة سحابية، ووصل تنبيه بأن جهازًا افتراضيًا متوقف ولا يستجيب لـ Ping. ما الأداة التي تستخدمها لاستكشاف المشكلة عن بُعد؟",
+    "options": [
+      "D. SMTP",
+      "A. Console port",
+      "B. SSH",
+      "C. Hypervisor console"
+    ],
+    "optionsAr": [
+      "SMTP",
+      "منفذ وحدة التحكم",
+      "SSH",
+      "وحدة تحكم Hypervisor"
+    ],
+    "answer": "B. SSH"
+  },
+  {
+    "id": "img-q84",
+    "stem": "Which of the following connects a server and a SAN and improves performance?",
+    "stemAr": "أي مما يلي يربط الخادم بشبكة SAN ويحسن الأداء؟",
+    "options": [
+      "A- Network interface card",
+      "B- Host bus adapter",
+      "C- Ethernet",
+      "D- SCSI"
+    ],
+    "optionsAr": [
+      "بطاقة واجهة الشبكة",
+      "مهايئ ناقل المضيف (HBA)",
+      "Ethernet",
+      "SCSI"
+    ],
+    "answer": "B- Host bus adapter"
+  },
+  {
+    "id": "img-q85",
+    "stem": "Which storage type provides block-level storage?",
+    "stemAr": "أي نوع من التخزين يوفر تخزينًا على مستوى الكتل؟",
+    "options": [
+      "D- SATA",
+      "B- NAS",
+      "C- DAS",
+      "A- SAN"
+    ],
+    "optionsAr": [
+      "SATA",
+      "NAS",
+      "DAS",
+      "SAN"
+    ],
+    "answer": "A- SAN"
+  },
+  {
+    "id": "img-q86",
+    "stem": "Which of the following protocols allows Fibre Channel to be transmitted over Ethernet?",
+    "stemAr": "أي بروتوكول يسمح بنقل Fibre Channel عبر Ethernet؟",
+    "options": [
+      "B- FCoE",
+      "A- HBA",
+      "C- iSCSI",
+      "D- SAN"
+    ],
+    "optionsAr": [
+      "FCoE",
+      "HBA",
+      "iSCSI",
+      "SAN"
+    ],
+    "answer": "B- FCoE"
+  },
+  {
+    "id": "img-q87",
+    "stem": "Which of the following command-line tools allows for the display of all active network connections and network protocol statistics?",
+    "stemAr": "أي أداة سطر أوامر تعرض جميع اتصالات الشبكة النشطة وإحصاءات بروتوكولات الشبكة؟",
+    "options": [
+      "D- Ipconfig and ifconfig",
+      "C- Traceroute",
+      "B- Ping",
+      "A- Netstat"
+    ],
+    "optionsAr": [
+      "Ipconfig وifconfig",
+      "Traceroute",
+      "Ping",
+      "Netstat"
+    ],
+    "answer": "A- Netstat"
+  },
+  {
+    "id": "img-q88",
+    "stem": "Which of the following is a scripting language?",
+    "stemAr": "أي مما يلي لغة برمجة نصية؟",
+    "options": [
+      "C- Java",
+      "D- PowerShell",
+      "B- C++",
+      "A- Cobol"
+    ],
+    "optionsAr": [
+      "Java",
+      "PowerShell",
+      "C++",
+      "COBOL"
+    ],
+    "answer": "D- PowerShell"
+  },
+  {
+    "id": "img-q89",
+    "stem": "Which configuration test measures the amount of time between a networked device’s request for data and the network’s response?",
+    "stemAr": "أي اختبار يقيس الزمن بين طلب جهاز متصل بالشبكة للبيانات واستجابة الشبكة؟",
+    "options": [
+      "A- Network bandwidth",
+      "D- Load balancing",
+      "C- Application availability",
+      "B- Network latency"
+    ],
+    "optionsAr": [
+      "عرض نطاق الشبكة",
+      "موازنة الأحمال",
+      "توفر التطبيق",
+      "زمن استجابة الشبكة"
+    ],
+    "answer": "B- Network latency"
+  },
+  {
+    "id": "img-q90",
+    "stem": "Which of the following would you use to remotely access a virtualization host in a secure fashion?",
+    "stemAr": "أي مما يلي تستخدمه للوصول الآمن عن بُعد إلى مضيف افتراضي؟",
+    "options": [
+      "B. Ping",
+      "A. Telnet",
+      "C. HTTPS",
+      "D. Console port"
+    ],
+    "optionsAr": [
+      "Ping",
+      "Telnet",
+      "HTTPS",
+      "منفذ وحدة التحكم"
+    ],
+    "answer": "C. HTTPS"
+  },
+  {
+    "id": "img-q91",
+    "stem": "You need a way to remotely execute commands against a server that is located on the internal network. Which tool can be used to accomplish this objective?",
+    "stemAr": "تحتاج إلى تنفيذ أوامر عن بُعد على خادم داخل الشبكة الداخلية. أي أداة تحقق ذلك؟",
+    "options": [
+      "B- Dig",
+      "A- Ping",
+      "C- Traceroute",
+      "D- Telnet"
+    ],
+    "optionsAr": [
+      "Dig",
+      "Ping",
+      "Traceroute",
+      "Telnet"
+    ],
+    "answer": "D- Telnet"
+  },
+  {
+    "id": "img-q92",
+    "stem": "Which of the following is considered a SAN protocol?",
+    "stemAr": "أي مما يلي يُعد بروتوكولًا لشبكة SAN؟",
+    "options": [
+      "A- FCP",
+      "D- DTE",
+      "B- IDE",
+      "C- SSD"
+    ],
+    "optionsAr": [
+      "FCP",
+      "DTE",
+      "IDE",
+      "SSD"
+    ],
+    "answer": "A- FCP"
+  },
+  {
+    "id": "img-q93",
+    "stem": "A website administrator is storing a large amount of multimedia objects in binary format for the corporate website. What type of storage object is this considered to be?",
+    "stemAr": "يخزن مسؤول موقع عددًا كبيرًا من ملفات الوسائط المتعددة بصيغة ثنائية. ما نوع كائن التخزين؟",
+    "options": [
+      "A- BLOB",
+      "D- Object ID",
+      "B- Replica",
+      "C- Metadata"
+    ],
+    "optionsAr": [
+      "BLOB",
+      "معرّف الكائن",
+      "نسخة متماثلة",
+      "بيانات وصفية"
+    ],
+    "answer": "A- BLOB"
+  },
+  {
+    "id": "img-q94",
+    "stem": "Which of the following allows you to connect a server to storage devices with speeds of 128 Gbps?",
+    "stemAr": "أي مما يلي يتيح ربط الخادم بأجهزة التخزين بسرعة 128 جيجابت/ثانية؟",
+    "options": [
+      "A- Ethernet",
+      "B- iSCSI",
+      "D- SAS",
+      "C- Fibre Channel"
+    ],
+    "optionsAr": [
+      "Ethernet",
+      "iSCSI",
+      "SAS",
+      "Fibre Channel"
+    ],
+    "answer": "C- Fibre Channel"
+  },
+  {
+    "id": "img-q95",
+    "stem": "You need to modify a routing table and create a static route. Which command-line tool can you use to accomplish this task?",
+    "stemAr": "تحتاج إلى تعديل جدول التوجيه وإنشاء مسار ثابت. ما أداة سطر الأوامر التي تستخدمها؟",
+    "options": [
+      "C- Route",
+      "A- Ping",
+      "B- Traceroute",
+      "D- Host"
+    ],
+    "optionsAr": [
+      "Route",
+      "Ping",
+      "Traceroute",
+      "Host"
+    ],
+    "answer": "C- Route"
+  },
+  {
+    "id": "img-q96",
+    "stem": "Which of the following would increase availability from a virtualization host to a storage device?",
+    "stemAr": "أي مما يلي يزيد التوفر بين مضيف افتراضي وجهاز تخزين؟",
+    "options": [
+      "A- Trunking",
+      "D- VLANs",
+      "B- Multipathing",
+      "C- Link aggregation"
+    ],
+    "optionsAr": [
+      "Trunking",
+      "VLANs",
+      "تعدد المسارات",
+      "تجميع الروابط"
+    ],
+    "answer": "B- Multipathing"
+  },
+  {
+    "id": "img-q97",
+    "stem": "Which of the following uses IP networks that enable servers to access remote disks as if they were locally attached?",
+    "stemAr": "أي مما يلي يستخدم شبكات IP لتمكين الخوادم من الوصول إلى أقراص بعيدة كما لو كانت متصلة محليًا؟",
+    "options": [
+      "C- iSCSI",
+      "D- Fibre Channel",
+      "A- SAS",
+      "B- SATA"
+    ],
+    "optionsAr": [
+      "iSCSI",
+      "Fibre Channel",
+      "SAS",
+      "SATA"
+    ],
+    "answer": "C- iSCSI"
+  },
+  {
+    "id": "img-q98",
+    "stem": "Which tool allows you to query DNS to obtain domain name or IP address mappings for a specified DNS record?",
+    "stemAr": "أي أداة تتيح الاستعلام من DNS لمعرفة تطابق اسم النطاق أو عنوان IP لسجل محدد؟",
+    "options": [
+      "D- Route",
+      "B- Ipconfig",
+      "A- Ping",
+      "C- Nslookup"
+    ],
+    "optionsAr": [
+      "Route",
+      "Ipconfig",
+      "Ping",
+      "Nslookup"
+    ],
+    "answer": "C- Nslookup"
+  },
+  {
+    "id": "img-q99",
+    "stem": "Which of the following tools can be used to verify if a host is available on the network?",
+    "stemAr": "أي أداة يمكن استخدامها للتحقق من توفر مضيف على الشبكة؟",
+    "options": [
+      "D- Ipconfig and ifconfig",
+      "A- Ping",
+      "B- ARP",
+      "C- Ipconfig"
+    ],
+    "optionsAr": [
+      "Ipconfig وifconfig",
+      "Ping",
+      "ARP",
+      "Ipconfig"
+    ],
+    "answer": "A- Ping"
+  },
+  {
+    "id": "img-q100",
+    "stem": "Which of the following is a benefit of remote hypervisor administration?",
+    "stemAr": "أي مما يلي فائدة لإدارة Hypervisor عن بُعد؟",
+    "options": [
+      "C. Not having access to a hypervisor host",
+      "B. Being able to remotely manage multiple hypervisor hosts from a single console",
+      "A. Only being able to modify one hypervisor host at a time",
+      "D. Remotely accessing a hypervisor host has no benefit"
+    ],
+    "optionsAr": [
+      "عدم القدرة على الوصول إلى مضيف Hypervisor",
+      "إدارة عدة مضيفات Hypervisor عن بُعد من وحدة تحكم واحدة",
+      "القدرة على تعديل مضيف واحد فقط في كل مرة",
+      "لا فائدة من الوصول إلى مضيف Hypervisor عن بُعد"
+    ],
+    "answer": "B. Being able to remotely manage multiple hypervisor hosts from a single console"
+  }
+]
